@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "AI Policy Atlas",
-    "baseUrl": "https://example.pages.dev",
+    "baseUrl": "https://ai-regulation-tracker.pages.dev",
     "dataAsOf": "2026-12-10",
     "version": "0.1.0",
     "disclaimer": "This site is provided for general information only and is not legal advice."
