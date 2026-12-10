@@ -11,7 +11,7 @@ const V = '2026-12-10'; // verification date for this build
 
 const site = {
   name: 'AI Policy Atlas',
-  baseUrl: 'https://ai-regulation-tracker.pages.dev', // Cloudflare Pages production domain (deployed 2026-12-10)
+  baseUrl: 'https://ai-regulation.x-f.ai', // Cloudflare Pages custom domain (bound 2026-12-10)
   dataAsOf: '2026-12-10',
   version: '0.1.0',
   disclaimer: 'This site is provided for general information only and is not legal advice.'
