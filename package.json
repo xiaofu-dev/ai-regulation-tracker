@@ -1,0 +1,16 @@
+{
+  "name": "ai-policy-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Global AI laws & regulations tracker — static site (English first)",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "check:links": "node scripts/check-links.js",
+    "check:data": "node scripts/check-data.js",
+    "verify": "npm run build && npm run check:data && npm run check:links",
+    "serve": "npx serve dist -l 4173"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
