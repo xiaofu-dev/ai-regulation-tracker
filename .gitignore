@@ -26,3 +26,6 @@ npm-debug.log*
 
 # workbuddy
 .workbuddy/
+
+# wrangler local cache/config (no token stored, but local-only)
+.wrangler/
