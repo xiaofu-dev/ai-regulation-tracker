@@ -320,6 +320,39 @@ function page404() {
   write('404.html', layout('Page not found', body, { path: '/404.html' }));
 }
 
+/* ---------------- Sitemap & robots ---------------- */
+// Enumerates every public page from data/db.json (never scans dist/, so the
+// 404 page and non-page assets are excluded by construction). All addresses
+// are absolute URLs on the canonical production domain (SITE.baseUrl).
+function pageSitemap() {
+  const base = String(SITE.baseUrl).replace(/\/+$/, '');
+  const entries = [];
+  const add = (urlPath, lastmod) => entries.push({ loc: base + urlPath, lastmod });
+
+  const asOf = SITE.dataAsOf;
+  add('/', asOf);                                   // home
+  add('/countries/', asOf);                          // countries index
+  DATA.countries.forEach(c => add(`/country/${c.id}/`, asOf));
+  add('/laws/', asOf);                               // laws index
+  DATA.regulations.forEach(r => add(`/law/${r.id}/`, r.lastVerified || asOf));
+  add('/compare/', asOf);                            // comparisons index
+  DATA.comparisons.forEach(cp => add(`/compare/${cp.id}/`, asOf));
+  add('/timeline/', asOf);
+  add('/about/', asOf);
+  // 404.html intentionally omitted (not a public page).
+
+  const urls = entries.map(e =>
+    `  <url>\n    <loc>${esc(e.loc)}</loc>\n    <lastmod>${esc(e.lastmod)}</lastmod>\n  </url>`).join('\n');
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+  write('sitemap.xml', xml);
+  return entries.length;
+}
+function pageRobots() {
+  const base = String(SITE.baseUrl).replace(/\/+$/, '');
+  const txt = `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`;
+  write('robots.txt', txt);
+}
+
 /* ---------------- run ---------------- */
 function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
@@ -337,9 +370,13 @@ function main() {
   pageAbout();
   page404();
 
+  const sitemapUrls = pageSitemap();
+  pageRobots();
+
   const pages = countFiles(OUT);
   console.log(`Built ${pages} HTML pages into ${path.relative(ROOT, OUT)}/`);
   console.log(`  countries=${DATA.countries.length} laws=${DATA.regulations.length} comparisons=${DATA.comparisons.length}`);
+  console.log(`  sitemap.xml=${sitemapUrls} URLs; robots.txt generated`);
 }
 function countFiles(dir) {
   let n = 0;
