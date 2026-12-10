@@ -1,0 +1,4236 @@
+{
+  "site": {
+    "name": "AI Policy Atlas",
+    "baseUrl": "https://example.pages.dev",
+    "dataAsOf": "2026-12-10",
+    "version": "0.1.0",
+    "disclaimer": "This site is provided for general information only and is not legal advice."
+  },
+  "countries": [
+    {
+      "id": "china",
+      "name": "China",
+      "region": "Asia-Pacific",
+      "flag": "🇨🇳",
+      "overview": "China regulates AI through a set of sector-specific administrative measures issued by the Cyberspace Administration and sector ministries, covering generative services, deep synthesis and recommendation algorithms.",
+      "regulators": [
+        "Cyberspace Administration of China (CAC)",
+        "Ministry of Industry and Information Technology (MIIT)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu",
+      "name": "European Union",
+      "region": "Europe",
+      "flag": "🇪🇺",
+      "overview": "The EU AI Act is the world’s first comprehensive horizontal AI regulation, applying a risk-based framework across the single market, complemented by data, digital-services and product-safety law.",
+      "regulators": [
+        "European Commission",
+        "AI Office",
+        "European AI Board",
+        "National market surveillance authorities"
+      ],
+      "note": ""
+    },
+    {
+      "id": "us",
+      "name": "United States",
+      "region": "North America",
+      "flag": "🇺🇸",
+      "overview": "The United States has no federal AI statute. Policy is set by executive orders and a growing patchwork of state laws, led by Colorado and California, amid active federal preemption debate.",
+      "regulators": [
+        "White House / OSTP",
+        "FTC",
+        "State Attorneys General"
+      ],
+      "note": ""
+    },
+    {
+      "id": "uk",
+      "name": "United Kingdom",
+      "region": "Europe",
+      "flag": "🇬🇧",
+      "overview": "The UK pursues a pro-innovation, sector-led approach. Binding duties come mainly through the Online Safety Act and data-protection law, with AI-specific copyright and regulation developed iteratively.",
+      "regulators": [
+        "Department for Science, Innovation and Technology (DSIT)",
+        "Ofcom",
+        "Information Commissioner’s Office (ICO)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "france",
+      "name": "France",
+      "region": "Europe",
+      "flag": "🇫🇷",
+      "overview": "As an EU member state, France applies the EU AI Act directly and is designating national competent authorities, while pursuing a national AI strategy and a prominent role in EU and global AI governance.",
+      "regulators": [
+        "Ministry for Digital Transition",
+        "CNIL",
+        "ANSSI"
+      ],
+      "note": ""
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "region": "Europe",
+      "flag": "🇩🇪",
+      "overview": "Germany applies the EU AI Act and is organising national implementation, market surveillance and research support through its federal ministries and existing sector regulators.",
+      "regulators": [
+        "Federal Ministry for Economic Affairs (BMWK)",
+        "Federal Ministry of the Interior",
+        "BfDI"
+      ],
+      "note": ""
+    },
+    {
+      "id": "netherlands",
+      "name": "Netherlands",
+      "region": "Europe",
+      "flag": "🇪🇺",
+      "overview": "The Netherlands combines EU AI Act implementation with a strong algorithmic-oversight tradition and experimental regulatory sandboxes run by the national data protection authority.",
+      "regulators": [
+        "Autoriteit Persoonsgegevens (AP)",
+        "Ministry of Economic Affairs"
+      ],
+      "note": ""
+    },
+    {
+      "id": "spain",
+      "name": "Spain",
+      "region": "Europe",
+      "flag": "🇪🇸",
+      "overview": "Spain hosts AESIA, the EU’s first dedicated national AI supervisory agency, and is implementing the EU AI Act alongside national AI strategy and sandbox initiatives.",
+      "regulators": [
+        "Spanish Agency for AI Supervision (AESIA)",
+        "AEPD"
+      ],
+      "note": ""
+    },
+    {
+      "id": "italy",
+      "name": "Italy",
+      "region": "Europe",
+      "flag": "🇮🇹",
+      "overview": "Italy became the first EU member state to adopt a comprehensive national AI law (1146-B) aligning domestic rules with the EU AI Act, alongside EU-level obligations.",
+      "regulators": [
+        "AgID",
+        "Agenzia per la Cybersicurezza Nazionale (ACN)",
+        "Garante per la protezione dei dati personali"
+      ],
+      "note": ""
+    },
+    {
+      "id": "switzerland",
+      "name": "Switzerland",
+      "region": "Europe",
+      "flag": "🇨🇭",
+      "overview": "Switzerland relies on sectoral law and self-regulation under its existing framework, while participating in the Council of Europe AI Convention and aligning with international standards.",
+      "regulators": [
+        "Federal Department of Justice and Police",
+        "FDPIC"
+      ],
+      "note": ""
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "region": "North America",
+      "flag": "🇨🇦",
+      "overview": "Canada has no federal AI statute: the proposed AIDA lapsed with prorogation in January 2025. Governance relies on privacy law, a voluntary code, and provincial rules such as Quebec’s Law 25.",
+      "regulators": [
+        "Privacy Commissioner of Canada",
+        "ISED",
+        "Provincial regulators"
+      ],
+      "note": ""
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "region": "Asia-Pacific",
+      "flag": "🇯🇵",
+      "overview": "Japan’s 2025 AI Act promotes R&D and adoption while relying on existing law and ministry guidelines, avoiding heavy ex-ante regulation. It anchors the Hiroshima AI Process.",
+      "regulators": [
+        "Cabinet Office / AI Strategic Headquarters",
+        "MIC",
+        "METI"
+      ],
+      "note": ""
+    },
+    {
+      "id": "korea",
+      "name": "South Korea",
+      "region": "Asia-Pacific",
+      "flag": "🇰🇷",
+      "overview": "Korea’s AI Basic Act, in force from January 2026, is the world’s second comprehensive horizontal AI law after the EU, with transparency and high-risk duties.",
+      "regulators": [
+        "Ministry of Science and ICT (MSIT)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "region": "Asia-Pacific",
+      "flag": "🇸🇬",
+      "overview": "Singapore uses a soft-law, pro-innovation model built on its Model AI Governance Framework, the GenAI framework and AI Verify, with binding baseline rules in privacy law.",
+      "regulators": [
+        "IMDA",
+        "PDPC"
+      ],
+      "note": ""
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "region": "Asia-Pacific",
+      "flag": "🇮🇳",
+      "overview": "India anchored its data regime with the DPDP Act 2023; the DPDP Rules were notified in November 2025 with phased commencement. AI-specific measures remain largely mission- and guidance-led.",
+      "regulators": [
+        "MeitY",
+        "Data Protection Board of India"
+      ],
+      "note": ""
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "region": "Asia-Pacific",
+      "flag": "🇦🇺",
+      "overview": "After consulting on mandatory high-risk guardrails, Australia’s 2025 National AI Plan chose a technology-neutral approach using existing law plus voluntary standards.",
+      "regulators": [
+        "Department of Industry, Science and Resources",
+        "AISI"
+      ],
+      "note": ""
+    },
+    {
+      "id": "indonesia",
+      "name": "Indonesia",
+      "region": "Asia-Pacific",
+      "flag": "🇮🇩",
+      "overview": "Indonesia has no dedicated AI law. AI is governed indirectly through electronic-system rules, the PDP Law and non-binding AI ethics guidance.",
+      "regulators": [
+        "Ministry of Communication and Digital Affairs (MOCDA)"
+      ],
+      "note": ""
+    },
+    {
+      "id": "thailand",
+      "name": "Thailand",
+      "region": "Asia-Pacific",
+      "flag": "🇹🇭",
+      "overview": "Thailand relies on the PDPA and AI ethics guidance; a draft AI law has been in development without enactment.",
+      "regulators": [
+        "Personal Data Protection Committee",
+        "MDES"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vietnam",
+      "name": "Vietnam",
+      "region": "Asia-Pacific",
+      "flag": "🇻🇳",
+      "overview": "Vietnam has set a national AI strategy and adopted a Personal Data Protection Law, with AI-specific rules evolving through sector guidance.",
+      "regulators": [
+        "Ministry of Science and Technology",
+        "Ministry of Public Security"
+      ],
+      "note": ""
+    },
+    {
+      "id": "newzealand",
+      "name": "New Zealand",
+      "region": "Asia-Pacific",
+      "flag": "🇳🇿",
+      "overview": "New Zealand uses existing privacy and consumer law, a voluntary Algorithm Charter and a 2025 National AI Strategy, with no dedicated AI act.",
+      "regulators": [
+        "MBIE",
+        "Office of the Privacy Commissioner"
+      ],
+      "note": ""
+    },
+    {
+      "id": "israel",
+      "name": "Israel",
+      "region": "Middle East",
+      "flag": "🇮🇱",
+      "overview": "Israel follows a sector-led AI policy with ministry-issued principles and privacy-law amendments rather than a single AI statute.",
+      "regulators": [
+        "Ministry of Innovation, Science and Technology",
+        "PPA"
+      ],
+      "note": ""
+    },
+    {
+      "id": "uae",
+      "name": "United Arab Emirates",
+      "region": "Middle East",
+      "flag": "🇦🇪",
+      "overview": "The UAE combines a national AI strategy and ethical charter with binding sector rules in financial free zones and federal data-protection law.",
+      "regulators": [
+        "Ministry of AI",
+        "UAE Council for AI",
+        "DIFC / DFSA"
+      ],
+      "note": ""
+    },
+    {
+      "id": "saudi",
+      "name": "Saudi Arabia",
+      "region": "Middle East",
+      "flag": "🇸🇦",
+      "overview": "Saudi Arabia governs AI through SDAIA’s data-protection law (PDPL) and non-binding AI ethics and generative-AI guidance under Vision 2030.",
+      "regulators": [
+        "SDAIA",
+        "NCA"
+      ],
+      "note": ""
+    },
+    {
+      "id": "brazil",
+      "name": "Brazil",
+      "region": "Latin America",
+      "flag": "🇧🇷",
+      "overview": "Brazil’s AI bill (PL 2338/2023) passed the Senate in 2024 and awaits the Chamber of Deputies; meanwhile the LGPD governs AI processing of personal data.",
+      "regulators": [
+        "ANPD",
+        "Senado Federal",
+        "Câmara dos Deputados"
+      ],
+      "note": ""
+    },
+    {
+      "id": "mexico",
+      "name": "Mexico",
+      "region": "Latin America",
+      "flag": "🇲🇽",
+      "overview": "Mexico has no enacted federal AI law. A general AI bill and a constitutional amendment remain under discussion, while data-protection and copyright rules apply.",
+      "regulators": [
+        "Senado",
+        "Cámara de Diputados",
+        "INAI"
+      ],
+      "note": ""
+    },
+    {
+      "id": "chile",
+      "name": "Chile",
+      "region": "Latin America",
+      "flag": "🇨🇱",
+      "overview": "Chile advanced a national AI policy and an AI bill in Congress; no comprehensive AI statute is in force.",
+      "regulators": [
+        "Ministerio de Ciencia",
+        "Congreso Nacional"
+      ],
+      "note": ""
+    },
+    {
+      "id": "colombia",
+      "name": "Colombia",
+      "region": "Latin America",
+      "flag": "🇨🇴",
+      "overview": "Colombia addresses AI through CONPES policy, data-protection law (Habeas Data) and bills in Congress; no AI statute is in force.",
+      "regulators": [
+        "CONPES",
+        "MinCiencias",
+        "SIC"
+      ],
+      "note": ""
+    },
+    {
+      "id": "southafrica",
+      "name": "South Africa",
+      "region": "Africa",
+      "flag": "🇿🇦",
+      "overview": "South Africa published a National AI Policy Framework in 2024 as a first step toward a future AI policy, with POPIA governing personal data.",
+      "regulators": [
+        "Department of Communications and Digital Technologies",
+        "Information Regulator"
+      ],
+      "note": ""
+    },
+    {
+      "id": "nigeria",
+      "name": "Nigeria",
+      "region": "Africa",
+      "flag": "🇳🇬",
+      "overview": "Nigeria released a National AI Strategy in 2024 and enforces the Nigeria Data Protection Act for AI processing of personal data.",
+      "regulators": [
+        "Nigeria Data Protection Commission",
+        "Federal Ministry of Communications"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kenya",
+      "name": "Kenya",
+      "region": "Africa",
+      "flag": "🇰🇪",
+      "overview": "Kenya is developing a 2025–2030 national AI strategy within an existing data-protection regime under the Data Protection Act.",
+      "regulators": [
+        "Ministry of ICT",
+        "Office of the Data Protection Commissioner"
+      ],
+      "note": ""
+    }
+  ],
+  "regulations": [
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Order No. 15 of seven authorities; in force 15 Aug 2023.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-07-10",
+          "event": "Published (Order No. 15)",
+          "global": true
+        },
+        {
+          "date": "2023-08-15",
+          "event": "Entered into force",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Providers of public-facing generative AI services in China",
+        "Foreign providers serving users in mainland China"
+      ],
+      "obligations": [
+        {
+          "text": "Use training data and base models from lawful sources; avoid IP infringement and obtain valid consent for personal information.",
+          "article": "Art. 7"
+        },
+        {
+          "text": "Label generated images and videos under the deep-synthesis rules.",
+          "article": "Art. 12"
+        },
+        {
+          "text": "Undertake security assessment and algorithm filing for services with public-opinion attributes.",
+          "article": "Art. 17"
+        }
+      ],
+      "penalties": "Warnings, public criticism and rectification orders; suspension of service for serious or persistent violations (Art. 21).",
+      "sources": [
+        "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
+      ],
+      "stale": false,
+      "officialLabel": "State Council / CAC official text (Chinese).",
+      "id": "cn-genai-interim",
+      "name": "Interim Measures for the Management of Generative Artificial Intelligence Services",
+      "shortName": "GenAI Interim Measures",
+      "country": "china",
+      "type": "Administrative measure",
+      "status": "In force",
+      "statusDate": "2023-08-15",
+      "officialUrl": "https://www.gov.cn/zhengce/zhengceku/202307/content_6891752.htm",
+      "summary": "China’s first horizontal rules for generative AI services offered to the public in mainland China. Providers must use lawful training data, respect IP and personal information, label generated content, and meet content-security and filing duties. Applies to public-facing services, not internal R&D."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2022-12-11",
+          "event": "Published"
+        },
+        {
+          "date": "2023-01-10",
+          "event": "Entered into force"
+        }
+      ],
+      "scope": [
+        "Providers and users of deep-synthesis internet information services"
+      ],
+      "obligations": [
+        {
+          "text": "Clearly label content produced with deep-synthesis technology.",
+          "article": "Art. 16"
+        },
+        {
+          "text": "Verify real identity of users who upload or publish deep-synthesis content.",
+          "article": "Art. 7"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "CAC official text (Chinese).",
+      "id": "cn-deep-synthesis",
+      "name": "Provisions on the Administration of Deep Synthesis of Internet Information Services",
+      "shortName": "Deep Synthesis Provisions",
+      "country": "china",
+      "type": "Administrative measure",
+      "status": "In force",
+      "statusDate": "2023-01-10",
+      "officialUrl": "https://www.cac.gov.cn/2022-12/11/c_1672221949318230.htm",
+      "summary": "Rules for deep-synthesis technologies (deepfakes), requiring explicit labelling of generated or edited content, identity verification and content-management duties for service providers and users."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2022-01-04",
+          "event": "Published"
+        },
+        {
+          "date": "2022-03-01",
+          "event": "Entered into force"
+        }
+      ],
+      "scope": [
+        "Providers of algorithmic recommendation services to the Chinese public"
+      ],
+      "obligations": [
+        {
+          "text": "File algorithm registration information with authorities.",
+          "article": "Art. 24"
+        },
+        {
+          "text": "Provide users an option to turn off personalised recommendations.",
+          "article": "Art. 17"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "CAC official text (Chinese).",
+      "id": "cn-algo-recommendation",
+      "name": "Provisions on the Governance of the Algorithmic Recommendation Services of Internet Information Services",
+      "shortName": "Algorithm Recommendation Rules",
+      "country": "china",
+      "type": "Administrative measure",
+      "status": "In force",
+      "statusDate": "2022-03-01",
+      "officialUrl": "https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm",
+      "summary": "Requires providers of algorithmic recommendation services to register algorithms, give users opt-out and non-personalised options, and avoid discriminatory or exploitative practices."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-03-14",
+          "event": "Published"
+        },
+        {
+          "date": "2025-09-01",
+          "event": "Entered into force"
+        }
+      ],
+      "scope": [
+        "Service providers and content platforms handling AI-generated content in China"
+      ],
+      "obligations": [
+        {
+          "text": "Apply explicit labels and implicit metadata to generated content.",
+          "article": "Art. 5-6"
+        },
+        {
+          "text": "Platforms must verify and display labels for uploaded content.",
+          "article": "Art. 9"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "CAC official text (Chinese).",
+      "id": "cn-ai-content-labeling",
+      "name": "Measures for Labelling AI-Generated Synthesised Content",
+      "shortName": "AI Content Labelling Measures",
+      "country": "china",
+      "type": "Administrative measure",
+      "status": "In force",
+      "statusDate": "2025-09-01",
+      "officialUrl": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "summary": "China’s 2025 rules set uniform labelling duties for AI-generated text, images, audio and video, requiring both explicit labels and embedded metadata to make synthetic content identifiable."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Entered into force 1 Aug 2024; obligations apply in phases through 2027.",
+      "statusSource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+      "keyDates": [
+        {
+          "date": "2024-06-13",
+          "event": "Adopted",
+          "global": true
+        },
+        {
+          "date": "2024-07-12",
+          "event": "Published in Official Journal",
+          "global": true
+        },
+        {
+          "date": "2024-08-01",
+          "event": "Entered into force",
+          "global": true
+        },
+        {
+          "date": "2025-02-02",
+          "event": "Prohibitions and AI literacy apply",
+          "global": true
+        },
+        {
+          "date": "2025-08-02",
+          "event": "GPAI obligations and governance apply",
+          "global": true
+        },
+        {
+          "date": "2026-08-02",
+          "event": "Transparency rules and most other provisions apply",
+          "global": true
+        },
+        {
+          "date": "2027-08-02",
+          "event": "High-risk obligations for embedded systems apply",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Providers and deployers of AI systems in the EU",
+        "Providers of general-purpose AI models",
+        "Importers, distributors and product manufacturers"
+      ],
+      "obligations": [
+        {
+          "text": "Do not place on the market prohibited AI practices (e.g. social scoring, untargeted facial-image scraping).",
+          "article": "Art. 5"
+        },
+        {
+          "text": "High-risk systems must have risk management, data governance, logging, documentation, human oversight and accuracy/robustness.",
+          "article": "Art. 9-15"
+        },
+        {
+          "text": "Providers of GPAI models must maintain technical documentation, respect EU copyright policy and publish a training-content summary.",
+          "article": "Art. 53"
+        },
+        {
+          "text": "Users of emotion-recognition or biometric systems must inform exposed persons; AI-generated content must be machine-readable and deepfakes labelled.",
+          "article": "Art. 50"
+        }
+      ],
+      "penalties": "Tiered: up to €35m or 7% of total worldwide annual turnover for prohibited practices; €15m/3% for other violations; €7.5m/1% for misleading information (Art. 99).",
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      ],
+      "stale": true,
+      "officialLabel": "Official Journal text (CELEX 32024R1689).",
+      "id": "eu-ai-act",
+      "name": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)",
+      "shortName": "EU AI Act",
+      "country": "eu",
+      "type": "Regulation",
+      "status": "In force (phased)",
+      "statusDate": "2024-08-01",
+      "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+      "summary": "The EU AI Act is the first comprehensive horizontal AI regulation. It bans unacceptable practices, sets duties for high-risk systems, transparency duties for generative AI and content, and obligations for general-purpose AI models, with risk-based penalties up to 7% of global turnover."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-08-02",
+          "event": "Published alongside GPAI obligations",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Providers of general-purpose AI models, including those with systemic risk"
+      ],
+      "obligations": [
+        {
+          "text": "Publish a detailed training-content summary and comply with the EU copyright policy (opt-out)."
+        },
+        {
+          "text": "For systemic-risk models, conduct model evaluations, adversarial testing and incident reporting."
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "European Commission official page.",
+      "id": "eu-gpai-code",
+      "name": "General-Purpose AI Code of Practice",
+      "shortName": "GPAI Code of Practice",
+      "country": "eu",
+      "type": "Guidance",
+      "status": "In force",
+      "statusDate": "2025-08-02",
+      "officialUrl": "https://digital-strategy.ec.europa.eu/en/policies/general-purpose-ai-code-practice",
+      "summary": "A voluntary code accompanying the AI Act’s GPAI obligations, organised around transparency, copyright and systemic-risk safety and security. Signatories gain a compliance presumption for the covered duties."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2022-10-19",
+          "event": "Entered into force"
+        },
+        {
+          "date": "2024-02-17",
+          "event": "Fully applicable",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Online intermediaries and very large online platforms operating in the EU"
+      ],
+      "obligations": [
+        {
+          "text": "Explain recommender-system parameters and offer a non-profiled option on large platforms.",
+          "article": "Art. 27"
+        },
+        {
+          "text": "Assess and mitigate systemic risks, including those from algorithmic systems.",
+          "article": "Art. 34"
+        }
+      ],
+      "penalties": "Up to 6% of worldwide annual turnover for very large online platforms.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official Journal text (CELEX 32022R2065).",
+      "id": "eu-dsa",
+      "name": "Regulation (EU) 2022/2065 on a Single Market For Digital Services (Digital Services Act)",
+      "shortName": "Digital Services Act",
+      "country": "eu",
+      "type": "Regulation",
+      "status": "In force",
+      "statusDate": "2024-02-17",
+      "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065",
+      "summary": "The DSA sets duties for online intermediaries, including transparency on content moderation and recommender systems, and risk assessments for very large platforms. It applies to AI-driven ranking and content systems used by covered platforms."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2022-11-01",
+          "event": "Entered into force"
+        },
+        {
+          "date": "2023-09-06",
+          "event": "Fully applicable"
+        }
+      ],
+      "scope": [
+        "Gatekeepers of core platform services in the EU"
+      ],
+      "obligations": [
+        {
+          "text": "Allow third-party interoperability and provide access to certain data.",
+          "article": "Art. 5-6"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official Journal text (CELEX 32022R1925).",
+      "id": "eu-dma",
+      "name": "Regulation (EU) 2022/1925 on contestable and fair markets in the digital sector (Digital Markets Act)",
+      "shortName": "Digital Markets Act",
+      "country": "eu",
+      "type": "Regulation",
+      "status": "In force",
+      "statusDate": "2023-09-06",
+      "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925",
+      "summary": "The DMA imposes ex-ante duties on designated gatekeepers in digital markets, with implications for AI services bundled into core platforms and for data access and interoperability."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-01-11",
+          "event": "Entered into force"
+        },
+        {
+          "date": "2025-09-12",
+          "event": "Fully applicable",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Manufacturers and providers of connected products and data-processing services"
+      ],
+      "obligations": [
+        {
+          "text": "Design connected products to give users access to generated data.",
+          "article": "Art. 3"
+        },
+        {
+          "text": "Share data with users and, on request, with third parties under fair terms.",
+          "article": "Art. 4-5"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official Journal text (CELEX 32023R2854).",
+      "id": "eu-data-act",
+      "name": "Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act)",
+      "shortName": "Data Act",
+      "country": "eu",
+      "type": "Regulation",
+      "status": "In force",
+      "statusDate": "2025-09-12",
+      "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2854",
+      "summary": "The Data Act sets rules on access to and sharing of data from connected products and related services, supporting the data supply side relevant to AI systems; it became fully applicable in September 2025."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Proposal withdrawn in 2025; no Directive adopted.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2022-09-28",
+          "event": "Proposal published"
+        },
+        {
+          "date": "2025-02-11",
+          "event": "Withdrawn by the Commission"
+        }
+      ],
+      "scope": [],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Commission proposal (COM/2022/496).",
+      "id": "eu-ai-liability",
+      "name": "Directive on adapting non-contractual civil liability rules to artificial intelligence (AI Liability Directive)",
+      "shortName": "AI Liability Directive (proposed)",
+      "country": "eu",
+      "type": "Draft",
+      "status": "Proposed",
+      "statusDate": "2022-09-28",
+      "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022PC0496",
+      "summary": "A proposed Directive to ease the burden of proof in civil claims for damage caused by AI systems. The Commission withdrew the proposal in 2025; it should not be treated as law."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-12-10",
+          "event": "Entered into force"
+        },
+        {
+          "date": "2026-09-11",
+          "event": "Vulnerability reporting duties apply"
+        },
+        {
+          "date": "2027-12-11",
+          "event": "Main obligations apply"
+        }
+      ],
+      "scope": [
+        "Manufacturers and distributors of products with digital elements"
+      ],
+      "obligations": [
+        {
+          "text": "Meet cybersecurity requirements across the product lifecycle and report actively exploited vulnerabilities.",
+          "article": "Art. 13-14"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official Journal text (CELEX 32024R2847).",
+      "id": "eu-cyber-resilience",
+      "name": "Regulation (EU) 2024/2847 on cyber resilience requirements for products and services (Cyber Resilience Act)",
+      "shortName": "Cyber Resilience Act",
+      "country": "eu",
+      "type": "Regulation",
+      "status": "In force (phased)",
+      "statusDate": "2024-12-10",
+      "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
+      "summary": "The CRA sets cybersecurity requirements for products with digital elements, including software with AI components, with reporting duties that apply from 2026 and most obligations from 2027."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-09-18",
+          "event": "Launched"
+        }
+      ],
+      "scope": [
+        "AI providers and deployers in Europe and beyond"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "European Commission official page.",
+      "id": "eu-ai-pact",
+      "name": "AI Pact",
+      "shortName": "AI Pact",
+      "country": "eu",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2024-09-18",
+      "officialUrl": "https://digital-strategy.ec.europa.eu/en/policies/ai-pact",
+      "summary": "A voluntary initiative encouraging organisations to prepare for AI Act compliance ahead of legal deadlines, including an early commitment to the AI Act’s key principles."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Revoked by the Initial Rescissions order of 20 Jan 2025 and replaced by EO 14179.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-10-30",
+          "event": "Signed",
+          "global": true
+        },
+        {
+          "date": "2025-01-20",
+          "event": "Revoked",
+          "global": true
+        }
+      ],
+      "scope": [
+        "US federal agencies and contractors (historical)"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Federal Register official text.",
+      "id": "us-eo14110",
+      "name": "Executive Order 14110 on Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence",
+      "shortName": "EO 14110 (revoked)",
+      "country": "us",
+      "type": "Executive order",
+      "status": "Repealed",
+      "statusDate": "2025-01-20",
+      "officialUrl": "https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence",
+      "summary": "The 2023 Biden AI executive order directed agencies on AI safety and security. It was revoked in January 2025 and is no longer operative; it is retained here for historical context."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-01-23",
+          "event": "Signed",
+          "global": true
+        },
+        {
+          "date": "2025-01-31",
+          "event": "Published in Federal Register"
+        }
+      ],
+      "scope": [
+        "US federal agencies"
+      ],
+      "obligations": [
+        {
+          "text": "Develop an AI Action Plan within 180 days.",
+          "article": "Sec. 4"
+        },
+        {
+          "text": "Review and suspend or revise actions taken under EO 14110 inconsistent with the new policy.",
+          "article": "Sec. 5"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official White House publication via GovInfo.",
+      "id": "us-eo14179",
+      "name": "Executive Order 14179 on Removing Barriers to American Leadership in Artificial Intelligence",
+      "shortName": "EO 14179",
+      "country": "us",
+      "type": "Executive order",
+      "status": "In force",
+      "statusDate": "2025-01-23",
+      "officialUrl": "https://www.govinfo.gov/content/pkg/DCPD-202500170/pdf/DCPD-202500170.pdf",
+      "summary": "Signed 23 January 2025, this order sets a policy of sustaining US AI leadership, revokes EO 14110-related actions, and directs an AI Action Plan and revision of OMB memoranda M-24-10 and M-24-18."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-07-23",
+          "event": "Released"
+        }
+      ],
+      "scope": [
+        "US federal government"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "White House official publication.",
+      "id": "us-ai-action-plan",
+      "name": "America’s AI Action Plan",
+      "shortName": "AI Action Plan",
+      "country": "us",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2025-07-23",
+      "officialUrl": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+      "summary": "The 2025 AI Action Plan, required by EO 14179, sets federal priorities on innovation, infrastructure and international AI leadership, organised around accelerating adoption, building infrastructure and leading globally."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Enacted 2024; effective date has been delayed by subsequent legislation and remains subject to change.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-05-17",
+          "event": "Signed by Governor",
+          "global": true
+        },
+        {
+          "date": "2026-02-01",
+          "event": "Original effective date (subsequently delayed)",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Developers and deployers of high-risk AI systems in Colorado"
+      ],
+      "obligations": [
+        {
+          "text": "Use reasonable care to avoid algorithmic discrimination in high-risk systems.",
+          "article": "C.R.S. 6-1-1702"
+        },
+        {
+          "text": "Deployers must conduct annual impact assessments.",
+          "article": "C.R.S. 6-1-1703"
+        },
+        {
+          "text": "Disclose known risks of algorithmic discrimination to the Attorney General and deployers.",
+          "article": "C.R.S. 6-1-1702"
+        }
+      ],
+      "penalties": "Violations are deceptive trade practices under the Colorado Consumer Protection Act; enforced exclusively by the Attorney General.",
+      "sources": [
+        "https://leg.colorado.gov/bills/hb25b-1009"
+      ],
+      "stale": true,
+      "officialLabel": "Colorado General Assembly official bill page.",
+      "id": "us-colorado-ai",
+      "name": "Colorado Senate Bill 24-205 — Consumer Protections for Artificial Intelligence",
+      "shortName": "Colorado AI Act",
+      "country": "us",
+      "type": "Law (state)",
+      "status": "Amended",
+      "statusDate": "2025-08-28",
+      "officialUrl": "https://leg.colorado.gov/bills/sb24-205",
+      "summary": "The first US state comprehensive AI law, imposing reasonable-care duties on developers and deployers of high-risk AI used in consequential decisions, with impact assessments and disclosure duties. Its original 1 February 2026 effective date was subsequently delayed; check current law."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-09-28",
+          "event": "Signed"
+        },
+        {
+          "date": "2026-01-01",
+          "event": "Operative date"
+        }
+      ],
+      "scope": [
+        "Developers of generative AI systems released in California"
+      ],
+      "obligations": [
+        {
+          "text": "Post on the developer’s website a summary of training data, including copyright status and source categories.",
+          "article": "Bus. & Prof. Code 22596"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "California Legislative Information official bill text.",
+      "id": "us-ca-ab730",
+      "name": "California Assembly Bill 730 — Generative artificial intelligence: training data transparency",
+      "shortName": "California AB 730",
+      "country": "us",
+      "type": "Law (state)",
+      "status": "In force",
+      "statusDate": "2026-01-01",
+      "officialUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB730",
+      "summary": "Requires developers of generative AI systems released on or after 1 January 2022 to post documentation describing the data used to train the system on their website."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-09-28",
+          "event": "Signed"
+        },
+        {
+          "date": "2026-01-01",
+          "event": "Operative date"
+        }
+      ],
+      "scope": [
+        "Providers of large generative AI systems with over one million monthly users"
+      ],
+      "obligations": [
+        {
+          "text": "Provide a free AI detection tool and embed manifests and provenance data in generated content.",
+          "article": "Bus. & Prof. Code 22757 et seq."
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "California Legislative Information official bill text.",
+      "id": "us-ca-sb942",
+      "name": "California Senate Bill 942 — AI transparency: provenance of AI-generated content",
+      "shortName": "California SB 942",
+      "country": "us",
+      "type": "Law (state)",
+      "status": "In force",
+      "statusDate": "2026-01-01",
+      "officialUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB942",
+      "summary": "Known as the California AI Transparency Act, it requires large generative AI providers to offer free tools to detect AI-generated content and to embed provenance metadata in images, audio and video."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-06-22",
+          "event": "Signed"
+        },
+        {
+          "date": "2026-01-01",
+          "event": "Effective date"
+        }
+      ],
+      "scope": [
+        "Persons who develop or deploy AI systems in Texas"
+      ],
+      "obligations": [
+        {
+          "text": "Prohibit AI intended to incite self-harm or manipulate human behaviour to cause harm.",
+          "article": "Sec. 552.003"
+        },
+        {
+          "text": "Disclose intended use of AI in certain interactions.",
+          "article": "Sec. 552.005"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Texas Legislature official bill record.",
+      "id": "us-texas-traiga",
+      "name": "Texas Responsible Artificial Intelligence Governance Act (HB 149)",
+      "shortName": "Texas TRAIGA",
+      "country": "us",
+      "type": "Law (state)",
+      "status": "In force",
+      "statusDate": "2026-01-01",
+      "officialUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+      "summary": "Texas’ 2025 AI law bans specified manipulative and discriminatory AI uses, sets disclosure duties and creates a regulatory sandbox, with enforcement by the Attorney General."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-03-22",
+          "event": "Signed"
+        },
+        {
+          "date": "2024-05-01",
+          "event": "Effective date"
+        }
+      ],
+      "scope": [
+        "Consumers interacting with generative AI in regulated occupations in Utah"
+      ],
+      "obligations": [
+        {
+          "text": "Disclose use of generative AI before or at the time of interaction when required.",
+          "article": "Utah Code 13-32-103"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Utah Legislature official bill text.",
+      "id": "us-utah-ai-policy",
+      "name": "Utah Artificial Intelligence Policy Act (SB 389)",
+      "shortName": "Utah AI Policy Act",
+      "country": "us",
+      "type": "Law (state)",
+      "status": "In force",
+      "statusDate": "2024-05-01",
+      "officialUrl": "https://le.utah.gov/~2024/bills/static/SB0389.html",
+      "summary": "Requires disclosure when a person interacts with a generative AI system in certain regulated occupations and establishes an AI learning laboratory and office."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-03-21",
+          "event": "Signed"
+        },
+        {
+          "date": "2024-07-01",
+          "event": "Effective date"
+        }
+      ],
+      "scope": [
+        "Use of AI to reproduce an individual’s voice or likeness in Tennessee"
+      ],
+      "obligations": [
+        {
+          "text": "Prohibit knowingly making unauthorised AI-generated imitations of a person’s voice or likeness.",
+          "article": "Tenn. Code Ann. 39-14-903 et seq."
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Tennessee General Assembly official bill record.",
+      "id": "us-tn-elvis",
+      "name": "Tennessee Ensuring Likeness, Voice and Image Security Act (ELVIS Act)",
+      "shortName": "Tennessee ELVIS Act",
+      "country": "us",
+      "type": "Law (state)",
+      "status": "In force",
+      "statusDate": "2024-07-01",
+      "officialUrl": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB2091",
+      "summary": "Extends Tennessee law to protect a person’s voice and likeness against unauthorised AI-generated imitations, though an injunction has limited parts of the law pending litigation."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2021-11-11",
+          "event": "Enacted"
+        },
+        {
+          "date": "2023-07-05",
+          "event": "Enforcement began"
+        }
+      ],
+      "scope": [
+        "Employers and employment agencies using automated employment decision tools in NYC"
+      ],
+      "obligations": [
+        {
+          "text": "Conduct an independent bias audit within the preceding year and publish results.",
+          "article": "NYC Admin. Code 20-870"
+        },
+        {
+          "text": "Notify candidates and employees about use of the tool.",
+          "article": "NYC Admin. Code 20-871"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "NYC Department of Consumer and Worker Protection official page.",
+      "id": "us-nyc-ll144",
+      "name": "New York City Local Law 144 — Automated Employment Decision Tools",
+      "shortName": "NYC Local Law 144",
+      "country": "us",
+      "type": "Law (local)",
+      "status": "In force",
+      "statusDate": "2023-07-05",
+      "officialUrl": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+      "summary": "Requires employers and employment agencies in New York City to conduct bias audits of automated employment decision tools and publish summary results before use."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-10-26",
+          "event": "Royal Assent",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Providers of online services that are likely to be accessed by users in the UK"
+      ],
+      "obligations": [
+        {
+          "text": "Use proportionate measures to reduce risks of harmful content, including from algorithmic systems.",
+          "article": "Part 3"
+        },
+        {
+          "text": "Protect children from age-inappropriate content.",
+          "article": "Part 4"
+        }
+      ],
+      "penalties": "Up to £18m or 10% of global turnover for the most serious breaches.",
+      "sources": [
+        "https://www.gov.uk/government/publications/online-safety-act-explainer"
+      ],
+      "stale": false,
+      "officialLabel": "UK Public General Act 2023 c. 50 (legislation.gov.uk).",
+      "id": "uk-online-safety",
+      "name": "Online Safety Act 2023",
+      "shortName": "Online Safety Act 2023",
+      "country": "uk",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2023-10-26",
+      "officialUrl": "https://www.legislation.gov.uk/ukpga/2023/50/contents",
+      "summary": "Imposes duties of care on online services to protect users, especially children, from harmful content, with powers for Ofcom to enforce through codes and, in severe cases, personal liability for executives. AI-driven recommendation and moderation systems fall in scope."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-06-19",
+          "event": "Royal Assent",
+          "global": true
+        },
+        {
+          "date": "2025-08-20",
+          "event": "First commencement regulations in force"
+        },
+        {
+          "date": "2025-09-30",
+          "event": "Online Safety Act s.124 amendments in force"
+        }
+      ],
+      "scope": [
+        "Data controllers and online service providers in the UK"
+      ],
+      "obligations": [
+        {
+          "text": "Government must publish a report on copyright works and AI systems.",
+          "article": "Part 1"
+        },
+        {
+          "text": "New statutory objectives for the Information Commissioner.",
+          "article": "Part 6"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "UK Public General Act 2025 c. 18 (legislation.gov.uk).",
+      "id": "uk-dua",
+      "name": "Data (Use and Access) Act 2025",
+      "shortName": "Data (Use and Access) Act 2025",
+      "country": "uk",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2025-06-19",
+      "officialUrl": "https://www.legislation.gov.uk/ukpga/2025/18/contents",
+      "summary": "Amends UK data-protection and online-safety law. It received Royal Assent on 19 June 2025 and commences in stages, including new ICO objectives and a government report on AI and copyright."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-02-16",
+          "event": "Published"
+        }
+      ],
+      "scope": [
+        "UK regulators and AI developers/deployers"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "UK Government official publication.",
+      "id": "uk-ai-regulation-white-paper",
+      "name": "AI Regulation: A Pro-Innovation Approach (white paper)",
+      "shortName": "AI Regulation White Paper",
+      "country": "uk",
+      "type": "Strategy",
+      "status": "Voluntary",
+      "statusDate": "2023-02-16",
+      "officialUrl": "https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach",
+      "summary": "Sets out the UK’s cross-sector, principles-based approach to AI regulation, with five principles to be applied by existing regulators rather than a single horizontal statute."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2017-06-28",
+          "event": "First strategy announced"
+        },
+        {
+          "date": "2021-06-30",
+          "event": "Updated strategy published"
+        }
+      ],
+      "scope": [
+        "French public sector, research and industry"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "French Ministry of Economy official page.",
+      "id": "fr-ai-strategy",
+      "name": "France National AI Strategy",
+      "shortName": "France AI Strategy",
+      "country": "france",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2021-06-30",
+      "officialUrl": "https://www.economie.gouv.fr/en/french-national-strategy-artificial-intelligence",
+      "summary": "France’s national AI strategy, updated in 2021, invests in research, talent, data and AI adoption, and positions France to implement EU AI rules and host major AI governance initiatives."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-08-01",
+          "event": "EU AI Act in force across France"
+        }
+      ],
+      "scope": [
+        "AI providers and deployers in France"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "French Ministry of Economy AI portal.",
+      "id": "fr-ai-act-implementation",
+      "name": "National implementation of the EU AI Act",
+      "shortName": "France AI Act Implementation",
+      "country": "france",
+      "type": "Guidance",
+      "status": "In force",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://www.economie.gouv.fr/en/artificial-intelligence",
+      "summary": "France is applying the EU AI Act directly and designating national competent and market-surveillance authorities, with CNIL and sector regulators involved in oversight."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2020-11-18",
+          "event": "Strategy adopted"
+        }
+      ],
+      "scope": [
+        "German research, industry and public sector"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "German Federal Ministry of Education and Research (BMBF).",
+      "id": "de-ai-strategy",
+      "name": "Germany National AI Strategy",
+      "shortName": "Germany AI Strategy",
+      "country": "germany",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2020-11-18",
+      "officialUrl": "https://www.bmbf.de/EN/Forschung/KI/ki_node.html",
+      "summary": "Germany’s AI strategy, adopted in 2020 and updated since, focuses on research excellence, innovation, data access and responsible AI, now aligned with EU AI Act implementation."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-08-01",
+          "event": "EU AI Act in force across Germany"
+        }
+      ],
+      "scope": [
+        "AI providers and deployers in Germany"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "German Federal Ministry for Economic Affairs (BMWK).",
+      "id": "de-ai-act-implementation",
+      "name": "National implementation of the EU AI Act",
+      "shortName": "Germany AI Act Implementation",
+      "country": "germany",
+      "type": "Guidance",
+      "status": "In force",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://www.bmwk.de/EN/Topics/Technologies/ArtificialIntelligence/artificialintelligence_node.html",
+      "summary": "Germany is implementing the EU AI Act nationally, organising market surveillance and notified bodies through federal ministries and existing regulators."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2021-01-01",
+          "event": "Government algorithm oversight programme expanded"
+        }
+      ],
+      "scope": [
+        "Dutch government agencies using algorithms"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Dutch government official page.",
+      "id": "nl-algorithm-oversight",
+      "name": "Algorithmic oversight and the Algorithm Register",
+      "shortName": "Netherlands Algorithm Oversight",
+      "country": "netherlands",
+      "type": "Guidance",
+      "status": "In force",
+      "statusDate": "2021-01-01",
+      "officialUrl": "https://www.rijksoverheid.nl/onderwerpen/algoritmen",
+      "summary": "The Netherlands promotes transparent government use of algorithms through an algorithm register and oversight framework, complemented by the DPA’s AI and algorithm guidance and regulatory sandboxes."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-08-01",
+          "event": "EU AI Act in force in the Netherlands"
+        }
+      ],
+      "scope": [
+        "AI providers and deployers in the Netherlands"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Dutch government AI portal.",
+      "id": "nl-ai-act-implementation",
+      "name": "National implementation of the EU AI Act",
+      "shortName": "Netherlands AI Act Implementation",
+      "country": "netherlands",
+      "type": "Guidance",
+      "status": "In force",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://www.rijksoverheid.nl/onderwerpen/kunstmatige-intelligentie",
+      "summary": "The Netherlands is designating competent authorities and market surveillance for the EU AI Act, building on its national algorithmic-oversight and sandbox experience."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-07-24",
+          "event": "AESIA established by Royal Decree-Law"
+        }
+      ],
+      "scope": [
+        "AI oversight in Spain"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official State Gazette (BOE).",
+      "id": "es-aesia",
+      "name": "Spanish Agency for AI Supervision (AESIA)",
+      "shortName": "AESIA",
+      "country": "spain",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2024-07-24",
+      "officialUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-14925",
+      "summary": "Spain created AESIA, the first dedicated national AI supervisory agency in the EU, to oversee AI Act implementation, promote sandboxes and protect rights in AI systems."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-08-01",
+          "event": "EU AI Act in force in Spain"
+        }
+      ],
+      "scope": [
+        "AI providers, deployers and public sector in Spain"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Spanish Ministry for Digital Transformation.",
+      "id": "es-ai-sandbox",
+      "name": "National AI Sandbox and AI Strategy",
+      "shortName": "Spain AI Sandbox",
+      "country": "spain",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://digital.gob.es/en/artificial-intelligence",
+      "summary": "Spain is rolling out a national AI sandbox and implementing the EU AI Act, with AESIA coordinating supervisory functions and public-sector AI adoption."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Final parliamentary approval on 17 Sep 2025; entry into force reported around 10 Oct 2025.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-03-20",
+          "event": "Senate passed the bill"
+        },
+        {
+          "date": "2025-06-25",
+          "event": "Chamber of Deputies approved"
+        },
+        {
+          "date": "2025-09-17",
+          "event": "Final parliamentary approval",
+          "global": true
+        },
+        {
+          "date": "2025-10-10",
+          "event": "Reported entry into force",
+          "global": true
+        }
+      ],
+      "scope": [
+        "AI providers and deployers in Italy",
+        "Employers, public administration and judicial bodies"
+      ],
+      "obligations": [
+        {
+          "text": "Interpret national rules consistently with Regulation (EU) 2024/1689.",
+          "article": "Art. 1"
+        },
+        {
+          "text": "Inform workers about AI used in automated decision-making or monitoring.",
+          "article": "Sector provisions"
+        },
+        {
+          "text": "Introduce a criminal offence for unlawful dissemination of deepfake content.",
+          "article": "Sanctions provisions"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [
+        "https://www.digitalpolicyalert.org/event/33552-parliament-adopted-bill-on-provisions-and-delegation-to-government-on-artificial-intelligence-including-copyright-protection-regulation"
+      ],
+      "stale": true,
+      "officialLabel": "Italian Senate bill record.",
+      "id": "it-ai-law",
+      "name": "Law on Provisions and Delegation to Government in Matters of Artificial Intelligence (Law 1146-B)",
+      "shortName": "Italy AI Law (1146-B)",
+      "country": "italy",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2025-10-10",
+      "officialUrl": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/58262.htm",
+      "summary": "Italy was the first EU member state to enact a national AI law, aligning with the EU AI Act while adding national rules on copyright, healthcare, employment and criminal liability for deepfakes. Two agencies, AgID and ACN, serve as competent authorities."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [],
+      "scope": [
+        "Data controllers using AI in Italy"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Garante per la protezione dei dati personali official page.",
+      "id": "it-gpdp-guidance",
+      "name": "Italian Data Protection Authority guidance on AI",
+      "shortName": "Garante AI Guidance",
+      "country": "italy",
+      "type": "Guidance",
+      "status": "In force",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://www.garanteprivacy.it/temi/intelligenza-artificiale",
+      "summary": "The Italian DPA has issued guidance and decisions on AI systems processing personal data, including on automated decision-making and generative AI, complementing GDPR and the national AI law."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-09-05",
+          "event": "Federal Council position on AI governance"
+        }
+      ],
+      "scope": [
+        "Swiss public sector and economy"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Swiss Federal Council official communication.",
+      "id": "ch-ai-policy",
+      "name": "Swiss federal policy and guidelines on artificial intelligence",
+      "shortName": "Switzerland AI Policy",
+      "country": "switzerland",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2021-01-01",
+      "officialUrl": "https://www.admin.ch/gov/en/start/documentation/media-releases.msg-id-85019.html",
+      "summary": "Switzerland relies on sectoral law and self-regulation for AI, endorsing international standards and participating in the Council of Europe AI Convention rather than enacting a horizontal AI act."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-09-01",
+          "event": "Fully in force",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Controllers processing personal data in Switzerland"
+      ],
+      "obligations": [
+        {
+          "text": "Provide information about automated decision-making in individual cases.",
+          "article": "Art. 22"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Fedlex official text.",
+      "id": "ch-fADP",
+      "name": "Revised Federal Act on Data Protection (FADP)",
+      "shortName": "Swiss FADP",
+      "country": "switzerland",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2023-09-01",
+      "officialUrl": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+      "summary": "Switzerland’s revised data-protection law, fully in force from September 2023, applies to automated decision-making and profiling, and thus to many AI systems processing personal data."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Died on the order paper when Parliament was prorogued on 5 Jan 2025; never became law.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2022-06-02",
+          "event": "Introduced"
+        },
+        {
+          "date": "2025-01-05",
+          "event": "Lapsed at prorogation",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Would have applied to high-impact AI systems (never in force)"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Parliament of Canada official bill record.",
+      "id": "ca-aida",
+      "name": "Artificial Intelligence and Data Act (AIDA), Bill C-27",
+      "shortName": "AIDA (lapsed)",
+      "country": "canada",
+      "type": "Draft",
+      "status": "Lapsed",
+      "statusDate": "2025-01-05",
+      "officialUrl": "https://www.parl.ca/legisinfo/en/bill/44-1/c-27",
+      "summary": "AIDA would have been Canada’s first horizontal AI statute, with high-impact AI duties. It died when Parliament was prorogued in January 2025 and has not been re-enacted; it is not binding law."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2021-09-22",
+          "event": "Assented to"
+        },
+        {
+          "date": "2023-09-22",
+          "event": "Main provisions in force",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Enterprises processing personal information in Quebec"
+      ],
+      "obligations": [
+        {
+          "text": "Inform a person when a decision based solely on automated processing is made about them and disclose the factors used.",
+          "article": "s. 12.1"
+        },
+        {
+          "text": "Allow a request for review of an automated decision.",
+          "article": "s. 12.1"
+        }
+      ],
+      "penalties": "Administrative monetary penalties up to C$10m or 2% of worldwide turnover.",
+      "sources": [
+        "https://www.cai.gouv.qc.ca/en/"
+      ],
+      "stale": false,
+      "officialLabel": "Lois et règlements du Québec official text.",
+      "id": "ca-quebec-law25",
+      "name": "Quebec Law 25 — An Act respecting the protection of personal information in the private sector",
+      "shortName": "Quebec Law 25",
+      "country": "canada",
+      "type": "Law (provincial)",
+      "status": "In force",
+      "statusDate": "2023-09-22",
+      "officialUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/p-39.1",
+      "summary": "Quebec’s privacy law gives individuals rights around automated decisions, including notice and disclosure of the factors used, and sets significant administrative penalties. Most provisions were in force by September 2023."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-06-13",
+          "event": "Royal Assent"
+        },
+        {
+          "date": "2026-01-01",
+          "event": "Employer AI disclosure duty effective"
+        }
+      ],
+      "scope": [
+        "Ontario public-sector institutions and certain employers"
+      ],
+      "obligations": [
+        {
+          "text": "Publish AI use and transparency information as prescribed.",
+          "article": "Part III"
+        },
+        {
+          "text": "Employers with 25+ employees must disclose AI use in job postings.",
+          "article": "Employment Standards Act amendments"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Legislative Assembly of Ontario official bill page.",
+      "id": "ca-ontario-bill194",
+      "name": "Ontario Bill 194 — Strengthening Cyber Security and Building Trust in the Public Sector Act",
+      "shortName": "Ontario Bill 194",
+      "country": "canada",
+      "type": "Law (provincial)",
+      "status": "In force",
+      "statusDate": "2024-06-13",
+      "officialUrl": "https://www.ola.org/en/legislative/bills/42/parliament/session/bill-194",
+      "summary": "Requires Ontario public-sector institutions to adopt AI transparency and accountability measures and supports cybersecurity modernisation. Employer job-posting AI disclosure duties took effect in 2026."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-09-18",
+          "event": "Code published"
+        }
+      ],
+      "scope": [
+        "Canadian and international developers of advanced generative AI systems"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "ISED official publication.",
+      "id": "ca-voluntary-code",
+      "name": "Voluntary Code of Conduct on the Responsible Development and Management of Advanced Generative AI Systems",
+      "shortName": "Canada Voluntary AI Code",
+      "country": "canada",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2023-09-18",
+      "officialUrl": "https://ised-isde.canada.ca/site/innovation-canada/en/voluntary-code-conduct-responsible-development-and-management-advanced-generative-ai-systems",
+      "summary": "A voluntary code for advanced generative AI systems, setting commitments on accountability, fairness, transparency and safety in the absence of a federal AI statute."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Promulgated 4 June 2025; came fully into effect in September 2025.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-06-04",
+          "event": "Promulgated (Act No. 53)",
+          "global": true
+        },
+        {
+          "date": "2025-09-01",
+          "event": "Came fully into effect",
+          "global": true
+        }
+      ],
+      "scope": [
+        "National and local government, research institutes, AI businesses and users"
+      ],
+      "obligations": [
+        {
+          "text": "Establish an AI Strategic Headquarters chaired by the Prime Minister.",
+          "article": "Art. 19"
+        },
+        {
+          "text": "Formulate an AI Basic Plan and promote AI-related education and research.",
+          "article": "Art. 18"
+        },
+        {
+          "text": "Government to investigate incidents and give guidance to operators.",
+          "article": "Art. 16"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [
+        "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/2025/11/2025_11_08_en.html"
+      ],
+      "stale": false,
+      "officialLabel": "Official English translation (Japanese Law Translation).",
+      "id": "jp-ai-act",
+      "name": "Act on Promotion of Research and Development, and Utilization of Artificial Intelligence-related Technology (Act No. 53 of 2025)",
+      "shortName": "Japan AI Act",
+      "country": "japan",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2025-09-01",
+      "officialUrl": "https://www.japaneselawtranslation.go.jp/en/laws/view/5066/en",
+      "summary": "Japan’s 2025 AI Act promotes R&D and use of AI while mitigating risks through government guidelines and existing laws. It establishes an AI Strategic Headquarters chaired by the Prime Minister and requires an AI Basic Plan."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-11-02",
+          "event": "Code of Conduct released",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Organisations developing advanced AI systems"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "METI official announcement.",
+      "id": "jp-hiroshima-code",
+      "name": "Hiroshima AI Process — International Code of Conduct for Advanced AI",
+      "shortName": "Hiroshima Code of Conduct",
+      "country": "japan",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2023-11-02",
+      "officialUrl": "https://www.meti.go.jp/english/press/2023/1102_001.html",
+      "summary": "A G7-born voluntary code of conduct for organisations developing advanced AI systems, covering risk management, transparency and accountability, with a reporting framework."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Promulgated as Act No. 20676 on 21 Jan 2025; in force 22 Jan 2026 with a grace period for transparency penalties.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-12-26",
+          "event": "Passed by the National Assembly"
+        },
+        {
+          "date": "2025-01-21",
+          "event": "Promulgated (Act No. 20676)",
+          "global": true
+        },
+        {
+          "date": "2026-01-22",
+          "event": "Entered into force",
+          "global": true
+        }
+      ],
+      "scope": [
+        "AI developers and providers in Korea",
+        "Foreign providers meeting revenue or user thresholds"
+      ],
+      "obligations": [
+        {
+          "text": "Notify users when they interact with high-impact or generative AI.",
+          "article": "Transparency provisions"
+        },
+        {
+          "text": "Label AI-generated content where it could be mistaken for reality.",
+          "article": "Transparency provisions"
+        },
+        {
+          "text": "Appoint a domestic representative if thresholds are met.",
+          "article": "Extraterritorial provisions"
+        }
+      ],
+      "penalties": "Administrative fines up to KRW 30 million for violations, with a grace period for transparency duties.",
+      "sources": [
+        "https://www.korea.net/NewsFocus/Policies/view?articleId=286185"
+      ],
+      "stale": false,
+      "officialLabel": "Korea Law Information Center (national law database).",
+      "id": "kr-ai-basic-act",
+      "name": "Basic Act on the Development of Artificial Intelligence and the Establishment of a Foundation for Trustworthiness",
+      "shortName": "Korea AI Basic Act",
+      "country": "korea",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2026-01-22",
+      "officialUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265027",
+      "summary": "Korea’s comprehensive AI framework law, in force from 22 January 2026. It establishes national AI policy, high-risk AI duties and transparency obligations for generative and high-risk AI, with a one-year grace period before penalties."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-01-01",
+          "event": "AI Safety Institute initiative advanced"
+        }
+      ],
+      "scope": [
+        "AI developers and the Korean public sector"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Ministry of Science and ICT official site.",
+      "id": "kr-ai-safety",
+      "name": "Korea AI Safety Institute and safety guidelines",
+      "shortName": "Korea AI Safety Framework",
+      "country": "korea",
+      "type": "Guidance",
+      "status": "In force",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://www.msit.go.kr/eng/index.do",
+      "summary": "Alongside the AI Basic Act, Korea is building an AI Safety Institute and guidance on safe and trustworthy AI, including evaluation of frontier models."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2019-01-23",
+          "event": "First edition released"
+        },
+        {
+          "date": "2020-01-21",
+          "event": "Second edition released"
+        }
+      ],
+      "scope": [
+        "Organisations deploying AI in Singapore"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "PDPC official page.",
+      "id": "sg-mgf",
+      "name": "Model AI Governance Framework",
+      "shortName": "Model AI Governance Framework",
+      "country": "singapore",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2020-01-21",
+      "officialUrl": "https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework",
+      "summary": "Singapore’s practical framework translating AI ethics principles into implementable measures, first released in 2019 and updated in 2020, with an implementation and self-assessment guide."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-01-16",
+          "event": "Draft released at Davos",
+          "global": true
+        },
+        {
+          "date": "2024-05-30",
+          "event": "Final framework released",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Model developers and generative AI deployers"
+      ],
+      "obligations": [
+        {
+          "text": "Address nine dimensions including accountability, data, incident reporting and content provenance."
+        },
+        {
+          "text": "Implement testing, assurance and security measures proportionate to risk."
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "AI Verify Foundation official page.",
+      "id": "sg-mgf-genai",
+      "name": "Model AI Governance Framework for Generative AI",
+      "shortName": "MGF for GenAI",
+      "country": "singapore",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2024-05-30",
+      "officialUrl": "https://aiverifyfoundation.sg/resources/mgf-gen-ai/",
+      "summary": "Finalised on 30 May 2024, this framework sets nine dimensions for trusted generative AI, from accountability and data to content provenance and safety R&D."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2022-01-01",
+          "event": "Launched at WEF Davos"
+        }
+      ],
+      "scope": [
+        "Organisations wishing to test and certify AI governance practices"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "AI Verify Foundation official site.",
+      "id": "sg-ai-verify",
+      "name": "AI Verify Framework and Toolkit",
+      "shortName": "AI Verify",
+      "country": "singapore",
+      "type": "Standard",
+      "status": "Voluntary",
+      "statusDate": "2022-01-01",
+      "officialUrl": "https://aiverifyfoundation.sg/",
+      "summary": "The world’s first voluntary AI governance testing framework and toolkit, launched by IMDA and PDPC, allowing organisations to demonstrate responsible AI through technical tests and process checks."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-08-22",
+          "event": "Presidential assent",
+          "global": true
+        },
+        {
+          "date": "2025-11-13",
+          "event": "DPDP Rules notified",
+          "global": true
+        },
+        {
+          "date": "2027-05-13",
+          "event": "Full operational enforcement (18 months after notification)",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Data fiduciaries processing digital personal data in India"
+      ],
+      "obligations": [
+        {
+          "text": "Give clear notice and obtain consent for processing personal data.",
+          "article": "s. 5-6"
+        },
+        {
+          "text": "Implement reasonable security safeguards and report breaches.",
+          "article": "s. 8"
+        },
+        {
+          "text": "Obtain verifiable parental consent for children’s data.",
+          "article": "s. 9"
+        }
+      ],
+      "penalties": "Monetary penalties up to INR 250 crore for breaches of obligations.",
+      "sources": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198217"
+      ],
+      "stale": false,
+      "officialLabel": "MeitY official data-protection page.",
+      "id": "in-dpdp",
+      "name": "Digital Personal Data Protection Act, 2023",
+      "shortName": "DPDP Act 2023",
+      "country": "india",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2023-08-22",
+      "officialUrl": "https://www.meity.gov.in/data-protection-framework",
+      "summary": "India’s first comprehensive data-protection law, assented to on 22 August 2023. Its provisions are being brought into force in phases by rules notified in November 2025; it governs AI systems processing personal data."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-11-13",
+          "event": "Notified",
+          "global": true
+        },
+        {
+          "date": "2026-11-13",
+          "event": "Consent-manager provisions commence"
+        },
+        {
+          "date": "2027-05-13",
+          "event": "Main provisions commence",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Data fiduciaries, consent managers and the Data Protection Board"
+      ],
+      "obligations": [
+        {
+          "text": "Publish clear privacy notices and facilitate consent withdrawal.",
+          "article": "Rule 3"
+        },
+        {
+          "text": "Implement security safeguards and 72-hour breach reporting.",
+          "article": "Rule 6-7"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "MeitY official data-protection page.",
+      "id": "in-dpdp-rules",
+      "name": "Digital Personal Data Protection Rules, 2025",
+      "shortName": "DPDP Rules 2025",
+      "country": "india",
+      "type": "Regulation",
+      "status": "In force",
+      "statusDate": "2025-11-13",
+      "officialUrl": "https://www.meity.gov.in/data-protection-framework",
+      "summary": "Final rules notified on 13 November 2025, operationalising the DPDP Act in phases: board and rule-making provisions immediately, consent-manager provisions after one year, and the main obligations after eighteen months."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2019-12-01",
+          "event": "Final principles released"
+        }
+      ],
+      "scope": [
+        "AI designers, developers and deployers in Australia"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Department of Industry official page.",
+      "id": "au-ethics-principles",
+      "name": "Australia’s AI Ethics Principles",
+      "shortName": "AI Ethics Principles",
+      "country": "australia",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2019-12-01",
+      "officialUrl": "https://www.industry.gov.au/publications/australias-artificial-intelligence-ethics-principles",
+      "summary": "Eight voluntary principles for ethical AI, including human-centred values, transparency, fairness, privacy and accountability, issued by the Australian government in 2019."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-09-01",
+          "event": "Released"
+        },
+        {
+          "date": "2025-10-21",
+          "event": "Guidance for AI Adoption published"
+        }
+      ],
+      "scope": [
+        "Australian organisations developing or deploying AI"
+      ],
+      "obligations": [
+        {
+          "text": "Publish an accountability process and risk-management approach.",
+          "article": "Guardrail 1-2"
+        },
+        {
+          "text": "Test systems, enable human oversight and inform end-users.",
+          "article": "Guardrail 4-6"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Department of Industry official page.",
+      "id": "au-voluntary-safety-standard",
+      "name": "Voluntary AI Safety Standard",
+      "shortName": "Voluntary AI Safety Standard",
+      "country": "australia",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2024-09-01",
+      "officialUrl": "https://www.industry.gov.au/publications/voluntary-ai-safety-standard",
+      "summary": "A voluntary standard built around ten guardrails covering accountability, risk management, testing, human oversight and transparency; superseded for guidance purposes by the 2025 Guidance for AI Adoption."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-12-02",
+          "event": "National AI Plan published",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Australian government, industry and research sectors"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Department of Industry official publication.",
+      "id": "au-national-ai-plan",
+      "name": "National AI Plan",
+      "shortName": "National AI Plan",
+      "country": "australia",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2025-12-02",
+      "officialUrl": "https://www.industry.gov.au/publications/national-ai-plan",
+      "summary": "Australia’s 2025 National AI Plan adopts a technology-neutral approach, using existing law plus voluntary standards rather than a dedicated AI act, and chose not to proceed with proposed mandatory guardrails for high-risk AI."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2022-09-30",
+          "event": "Enacted"
+        },
+        {
+          "date": "2024-10-17",
+          "event": "Transition period ended"
+        }
+      ],
+      "scope": [
+        "Controllers and processors of personal data in Indonesia"
+      ],
+      "obligations": [
+        {
+          "text": "Allow data subjects to object to automated decision-making.",
+          "article": "Art. 45"
+        },
+        {
+          "text": "Conduct data-protection impact assessments for high-risk processing.",
+          "article": "Art. 34"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official regulation reference.",
+      "id": "id-pdp",
+      "name": "Personal Data Protection Law (Law No. 27 of 2022)",
+      "shortName": "Indonesia PDP Law",
+      "country": "indonesia",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2024-10-17",
+      "officialUrl": "https://www.ojk.go.id/id/kanal/perbankan/regulasi/uu-nomor-27-tahun-2022-tentang-pelindungan-data-pribadi",
+      "summary": "Indonesia’s first comprehensive data-protection law grants rights around automated decision-making and requires safeguards for personal data processed by AI systems. Full effect followed a two-year transition."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-01-01",
+          "event": "Issued"
+        }
+      ],
+      "scope": [
+        "AI developers and users in Indonesia"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Ministry of Communication and Informatics official site.",
+      "id": "id-ai-ethics",
+      "name": "Circular Letter on AI Ethics (SE 9/2023)",
+      "shortName": "Indonesia AI Ethics Guidance",
+      "country": "indonesia",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2023-01-01",
+      "officialUrl": "https://www.komdigi.go.id/berita/detail/kominfo-terbitkan-surat-edaran-etika-ai",
+      "summary": "Non-binding ethics guidance for AI developers and users, covering inclusivity, humanity, security, transparency, accountability and personal-data protection."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2019-05-27",
+          "event": "Published"
+        },
+        {
+          "date": "2022-06-01",
+          "event": "Fully in force",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Data controllers and processors in Thailand"
+      ],
+      "obligations": [
+        {
+          "text": "Inform data subjects about automated decision-making and provide an explanation on request.",
+          "article": "s. 28"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Personal Data Protection Committee official site.",
+      "id": "th-pdp",
+      "name": "Personal Data Protection Act B.E. 2562 (2019)",
+      "shortName": "Thailand PDPA",
+      "country": "thailand",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2022-06-01",
+      "officialUrl": "https://www.pdpc.or.th/en/knowledge/detail/Personal-Data-Protection-Act-BE-2562-2019",
+      "summary": "Thailand’s data-protection law, fully in force from June 2022, governs AI systems processing personal data and grants rights around automated decision-making."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-01-01",
+          "event": "Drafting and consultation underway"
+        }
+      ],
+      "scope": [
+        "Prospective AI providers and deployers in Thailand"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Ministry of Digital Economy and Society official site.",
+      "id": "th-ai-draft",
+      "name": "Draft AI Law (Thailand)",
+      "shortName": "Thailand Draft AI Law",
+      "country": "thailand",
+      "type": "Draft",
+      "status": "Proposed",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://www.mdes.go.th/",
+      "summary": "Thailand has been developing AI-specific legislation and governance guidelines; a dedicated AI law has not been enacted."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2021-01-01",
+          "event": "Strategy approved"
+        }
+      ],
+      "scope": [
+        "Vietnamese government, research and business sectors"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Ministry of Science and Technology official site.",
+      "id": "vn-ai-strategy",
+      "name": "National Strategy on Artificial Intelligence to 2030, with a vision to 2050",
+      "shortName": "Vietnam AI Strategy",
+      "country": "vietnam",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2021-01-01",
+      "officialUrl": "https://www.most.gov.vn/en/pages/home.aspx",
+      "summary": "Vietnam’s national AI strategy sets goals for AI research, adoption, talent and governance through 2030, with a long-term vision to 2050."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-06-26",
+          "event": "Passed by the National Assembly"
+        },
+        {
+          "date": "2026-01-01",
+          "event": "Effective date"
+        }
+      ],
+      "scope": [
+        "Organisations processing personal data in Vietnam"
+      ],
+      "obligations": [
+        {
+          "text": "Establish a lawful basis and inform individuals about automated processing.",
+          "article": "Automated-decision provisions"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Government legal document portal.",
+      "id": "vn-pdp-law",
+      "name": "Personal Data Protection Law (Law No. 91/2025/QH15)",
+      "shortName": "Vietnam PDPL",
+      "country": "vietnam",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2026-01-01",
+      "officialUrl": "https://vanban.chinhphu.vn/",
+      "summary": "Vietnam adopted its first standalone Personal Data Protection Law in 2025, applying to AI systems that process personal data, with rights around automated decisions and profiling."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2020-07-28",
+          "event": "Launched with 21 signatories",
+          "global": true
+        },
+        {
+          "date": "2022-09-01",
+          "event": "Independent review published"
+        }
+      ],
+      "scope": [
+        "New Zealand government agencies"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Data.govt.nz official page.",
+      "id": "nz-algorithm-charter",
+      "name": "Algorithm Charter for Aotearoa New Zealand",
+      "shortName": "Algorithm Charter",
+      "country": "newzealand",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2020-07-28",
+      "officialUrl": "https://data.govt.nz/toolkit/data-ethics/government-algorithm-transparency-and-accountability/algorithm-charter/",
+      "summary": "A voluntary, government-wide commitment by agencies to use algorithms transparently and accountably, with principles on human oversight, fairness and Te Ao Māori perspectives."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2020-12-01",
+          "event": "Privacy Act 2020 in force"
+        },
+        {
+          "date": "2025-11-03",
+          "event": "Biometric Processing Privacy Code in force",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Agencies processing personal information in New Zealand"
+      ],
+      "obligations": [
+        {
+          "text": "Apply information privacy principles to AI collection and use of personal data.",
+          "article": "IPP 1-12"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Office of the Privacy Commissioner official page.",
+      "id": "nz-privacy-act",
+      "name": "Privacy Act 2020 and Biometric Processing Privacy Code 2025",
+      "shortName": "NZ Privacy Act & Biometric Code",
+      "country": "newzealand",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2025-11-03",
+      "officialUrl": "https://www.privacy.org.nz/privacy-act-2020/",
+      "summary": "New Zealand’s Privacy Act is the main legal framework for AI processing personal information, supplemented by the binding Biometric Processing Privacy Code 2025 relevant to facial recognition."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-07-01",
+          "event": "Strategy released"
+        }
+      ],
+      "scope": [
+        "New Zealand businesses, government and research"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "MBIE official AI page.",
+      "id": "nz-ai-strategy",
+      "name": "National AI Strategy: Investing with Confidence",
+      "shortName": "NZ National AI Strategy",
+      "country": "newzealand",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2025-07-01",
+      "officialUrl": "https://www.mbie.govt.nz/science-and-technology/science-and-innovation/ai/",
+      "summary": "New Zealand’s first National AI Strategy, released in 2025, is adoption-focused and principles-based, accompanied by voluntary responsible-AI guidance rather than new prescriptive law."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-01-01",
+          "event": "AI policy principles published"
+        }
+      ],
+      "scope": [
+        "Israeli government and economy"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Israel Government official page.",
+      "id": "il-ai-policy",
+      "name": "Israel National AI Policy Principles",
+      "shortName": "Israel AI Policy",
+      "country": "israel",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2023-01-01",
+      "officialUrl": "https://www.gov.il/en/pages/artificial-intelligence-policy",
+      "summary": "Israel pursues a sector-led AI policy built on principles for responsible and trustworthy AI, issued by government ministries rather than a comprehensive AI statute."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-08-01",
+          "event": "Amendment passed"
+        },
+        {
+          "date": "2025-08-14",
+          "event": "Key provisions effective"
+        }
+      ],
+      "scope": [
+        "Data controllers in Israel"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Israel Ministry of Justice official page.",
+      "id": "il-privacy-amendment",
+      "name": "Privacy Protection Law (Amendment 13) — automated decisions",
+      "shortName": "Israel Privacy Amendment 13",
+      "country": "israel",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2025-08-14",
+      "officialUrl": "https://www.gov.il/en/departments/general/privacy-protection-law",
+      "summary": "Amendments to Israel’s privacy law strengthen rules on automated decision-making and database registration, relevant to AI systems processing personal information."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2017-10-01",
+          "event": "Launched",
+          "global": true
+        }
+      ],
+      "scope": [
+        "UAE federal and emirate-level government and economy"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "UAE AI Office official strategy PDF.",
+      "id": "ae-ai-strategy",
+      "name": "UAE National Strategy for Artificial Intelligence 2031",
+      "shortName": "UAE AI Strategy 2031",
+      "country": "uae",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2017-10-01",
+      "officialUrl": "https://ai.gov.ae/wp-content/uploads/2021/07/UAE-National-Strategy-for-Artificial-Intelligence-2031.pdf",
+      "summary": "Launched in 2017, the UAE AI Strategy 2031 aims to make the country a global AI leader by 2031 across eight objectives spanning talent, research, data and governance."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-06-01",
+          "event": "Issued by the Cabinet"
+        }
+      ],
+      "scope": [
+        "UAE public and private sector AI development and use"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "UAE Federal Legislation portal.",
+      "id": "ae-ai-charter",
+      "name": "UAE Charter for the Development and Use of Artificial Intelligence",
+      "shortName": "UAE AI Charter",
+      "country": "uae",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2024-06-01",
+      "officialUrl": "https://uaelegislation.gov.ae/",
+      "summary": "A 2024 charter setting out twelve human-centric ethical principles for AI development and use, non-binding but authoritative across federal entities."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-09-01",
+          "event": "Revised regulations in force"
+        }
+      ],
+      "scope": [
+        "Firms operating in the Dubai International Financial Centre"
+      ],
+      "obligations": [
+        {
+          "text": "Conduct a data protection impact assessment for automated decision-making.",
+          "article": "Regulation 10"
+        },
+        {
+          "text": "Provide meaningful information about the logic and consequences of decisions.",
+          "article": "Regulation 10"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "DIFC official data-protection page.",
+      "id": "ae-difc-reg10",
+      "name": "DIFC Data Protection Law — Regulation 10 on Automated Decision-Making",
+      "shortName": "DIFC Regulation 10",
+      "country": "uae",
+      "type": "Regulation",
+      "status": "In force",
+      "statusDate": "2023-09-01",
+      "officialUrl": "https://www.difc.ae/business/operating/data-protection/regulation/",
+      "summary": "The DIFC’s revised data-protection regulations include a dedicated rule on automated decision-making, requiring data-protection impact assessments and transparency for AI systems in the financial centre."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Effective 14 September 2023 with a one-year grace period; fully enforceable from 14 September 2024.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2021-09-16",
+          "event": "Published"
+        },
+        {
+          "date": "2023-09-14",
+          "event": "Effective"
+        },
+        {
+          "date": "2024-09-14",
+          "event": "Grace period ended; full enforcement",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Entities processing personal data of individuals in Saudi Arabia, including foreign providers"
+      ],
+      "obligations": [
+        {
+          "text": "Obtain explicit consent for decisions based solely on automated processing.",
+          "article": "Automated-decision provisions"
+        },
+        {
+          "text": "Appoint a DPO and maintain processing records where required.",
+          "article": "PDPL implementing regulations"
+        }
+      ],
+      "penalties": "Fines up to SAR 5 million and imprisonment for unlawful disclosure of sensitive data.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "SDAIA official portal (PDPL under National Data Management Office).",
+      "id": "sa-pdpl",
+      "name": "Personal Data Protection Law (PDPL)",
+      "shortName": "Saudi PDPL",
+      "country": "saudi",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2024-09-14",
+      "officialUrl": "https://sdaia.gov.sa/en/Pages/Default.aspx",
+      "summary": "Saudi Arabia’s data-protection law is the main binding instrument for AI systems processing personal data. It has extraterritorial reach and requires explicit consent for solely automated decisions with legal or significant effects."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-01-01",
+          "event": "AI Ethics Principles released"
+        },
+        {
+          "date": "2024-01-01",
+          "event": "Generative AI Guidelines released"
+        }
+      ],
+      "scope": [
+        "AI developers and deployers in Saudi Arabia"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "SDAIA National Center for AI official page.",
+      "id": "saudi-ai-ethics",
+      "name": "SDAIA AI Ethics Principles and Generative AI Guidelines",
+      "shortName": "SDAIA AI Guidance",
+      "country": "saudi",
+      "type": "Guidance",
+      "status": "Voluntary",
+      "statusDate": "2024-01-01",
+      "officialUrl": "https://sdaia.gov.sa/en/Sectors/Ncai/Pages/default.aspx",
+      "summary": "Non-binding AI ethics principles and generative-AI guidelines issued by SDAIA, covering fairness, transparency, accountability and human oversight, aligned with the National Strategy for Data and AI."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "Approved by the Senate on 10 Dec 2024; transmitted to the Chamber of Deputies on 17 Mar 2025 and under committee review.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-05-03",
+          "event": "Introduced in the Senate"
+        },
+        {
+          "date": "2024-12-10",
+          "event": "Approved by the Senate",
+          "global": true
+        },
+        {
+          "date": "2025-03-17",
+          "event": "Received by the Chamber of Deputies",
+          "global": true
+        }
+      ],
+      "scope": [
+        "AI developers and deployers in Brazil (if enacted)"
+      ],
+      "obligations": [
+        {
+          "text": "Classify systems by risk and follow impact-assessment duties for high-risk AI.",
+          "article": "Proposed Art. 12-26"
+        },
+        {
+          "text": "Publish a summary of copyright-protected content used to develop AI systems.",
+          "article": "Proposed Art. 62"
+        }
+      ],
+      "penalties": "Proposed fines up to BRL 50 million or 2% of revenue (not yet in force).",
+      "sources": [],
+      "stale": true,
+      "officialLabel": "Senado Federal official bill record.",
+      "id": "br-pl2338",
+      "name": "Bill No. 2338/2023 on the use of Artificial Intelligence",
+      "shortName": "Brazil AI Bill (PL 2338)",
+      "country": "brazil",
+      "type": "Draft",
+      "status": "Proposed",
+      "statusDate": "2024-12-10",
+      "officialUrl": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157666",
+      "summary": "Brazil’s flagship AI bill adopts a risk-based framework with prohibited practices, high-risk duties and rights for affected persons. It passed the Senate in December 2024 but is not yet law."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-01-01",
+          "event": "Plan approved"
+        }
+      ],
+      "scope": [
+        "Brazilian research, industry and public sector"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Ministry of Science, Technology and Innovation official site.",
+      "id": "br-pbia",
+      "name": "Brazilian Artificial Intelligence Plan 2024-2028 (PBIA)",
+      "shortName": "PBIA",
+      "country": "brazil",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2024-01-01",
+      "officialUrl": "https://www.gov.br/mcti/pt-br",
+      "summary": "A four-year national plan committing around BRL 23 billion to AI infrastructure, skills, research, public-sector applications and governance."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2018-08-14",
+          "event": "Published"
+        },
+        {
+          "date": "2020-09-18",
+          "event": "In force",
+          "global": true
+        }
+      ],
+      "scope": [
+        "Controllers and processors of personal data in Brazil"
+      ],
+      "obligations": [
+        {
+          "text": "Provide for review of decisions made solely by automated processing.",
+          "article": "Art. 20"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official text at Planalto.",
+      "id": "br-lgpd",
+      "name": "Lei Geral de Proteção de Dados (LGPD, Law 13.709/2018)",
+      "shortName": "LGPD",
+      "country": "brazil",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2020-09-18",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "summary": "Brazil’s data-protection law applies to AI systems processing personal data and grants rights regarding decisions made solely by automated processing."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2018-01-01",
+          "event": "Strategy published"
+        }
+      ],
+      "scope": [
+        "Mexican public sector, research and industry"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Mexican government official portal.",
+      "id": "mx-ai-strategy",
+      "name": "Mexico National Artificial Intelligence Strategy",
+      "shortName": "Mexico AI Strategy",
+      "country": "mexico",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2018-01-01",
+      "officialUrl": "https://www.gob.mx/salud/documentos/estrategia-nacional-de-inteligencia-artificial",
+      "summary": "Mexico was among the first Latin American countries to publish a national AI strategy, focused on governance, research, skills, data and ethics."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-02-19",
+          "event": "Constitutional amendment bill introduced"
+        },
+        {
+          "date": "2025-04-22",
+          "event": "General AI law bill introduced"
+        }
+      ],
+      "scope": [
+        "Prospective AI providers and deployers in Mexico (if enacted)"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Cámara de Diputados legislative portal.",
+      "id": "mx-ai-bill",
+      "name": "Federal Law for the Ethical, Sovereign and Inclusive Development of Artificial Intelligence (proposed)",
+      "shortName": "Mexico Federal AI Bill",
+      "country": "mexico",
+      "type": "Draft",
+      "status": "Proposed",
+      "statusDate": "2025-04-22",
+      "officialUrl": "https://www.diputados.gob.mx/LeyesBiblio/",
+      "summary": "A comprehensive AI bill proposing a National AI Commission (CONAIA) and risk-based duties. It remains under legislative discussion; Mexico has no enacted federal AI law."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-03-21",
+          "event": "New LFPDPPP published"
+        }
+      ],
+      "scope": [
+        "Private entities processing personal data in Mexico"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official text at Cámara de Diputados.",
+      "id": "mx-lfpdp",
+      "name": "Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP)",
+      "shortName": "Mexico LFPDPPP",
+      "country": "mexico",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2025-03-21",
+      "officialUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf",
+      "summary": "A new private-sector data-protection law replaced the 2010 law in March 2025, applying to AI systems that process personal data in Mexico."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-01-01",
+          "event": "National AI policy advanced"
+        }
+      ],
+      "scope": [
+        "Chilean research, public and private sectors"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Ministry of Science, Technology, Knowledge and Innovation.",
+      "id": "cl-ai-policy",
+      "name": "Chile National Artificial Intelligence Policy",
+      "shortName": "Chile AI Policy",
+      "country": "chile",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2024-01-01",
+      "officialUrl": "https://www.ciencia.gob.cl/",
+      "summary": "Chile has advanced a national AI policy and a draft AI law, aiming to promote AI development with ethical safeguards; no comprehensive AI statute is in force."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-01-01",
+          "event": "Bill under parliamentary discussion"
+        }
+      ],
+      "scope": [
+        "Prospective AI providers in Chile"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Congreso Nacional official portal.",
+      "id": "cl-ai-bill",
+      "name": "Artificial Intelligence Bill (Chile)",
+      "shortName": "Chile AI Bill",
+      "country": "chile",
+      "type": "Draft",
+      "status": "Proposed",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://www.congreso.cl/",
+      "summary": "Chile has introduced AI legislation in Congress; it remains under discussion and is not enacted."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-01-01",
+          "event": "AI policy direction issued"
+        }
+      ],
+      "scope": [
+        "Colombian public and private sectors"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Departamento Nacional de Planeación official site.",
+      "id": "co-conpes-ai",
+      "name": "CONPES policy for artificial intelligence",
+      "shortName": "Colombia AI Policy",
+      "country": "colombia",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2023-01-01",
+      "officialUrl": "https://www.dnp.gov.co/",
+      "summary": "Colombia addresses AI through CONPES policy documents setting principles and governance for responsible AI, complemented by data-protection law."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2012-10-17",
+          "event": "Published"
+        }
+      ],
+      "scope": [
+        "Controllers and processors of personal data in Colombia"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Colombian legal information portal.",
+      "id": "co-habeas-data",
+      "name": "Statutory Law 1581 of 2012 (Habeas Data)",
+      "shortName": "Colombia Habeas Data Law",
+      "country": "colombia",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2012-10-17",
+      "officialUrl": "https://www.suin-juriscol.gov.co/",
+      "summary": "Colombia’s data-protection law governs AI processing of personal data, with consent requirements and rights enforced by the Superintendence of Industry and Commerce."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "2024 non-binding Framework published; a Draft National AI Policy based on it was gazetted on 10 Apr 2026 for public comment.",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-08-01",
+          "event": "AI Policy Framework published",
+          "global": true
+        },
+        {
+          "date": "2026-04-10",
+          "event": "Draft National AI Policy gazetted (Notice 3880)",
+          "global": true
+        }
+      ],
+      "scope": [
+        "South African public and private sectors"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [
+        "https://oecd.ai/en/dashboards/policy-initiatives/south-africa-national-artificial-intelligence-policy-framework"
+      ],
+      "stale": false,
+      "officialLabel": "Government Gazette No. 54477, Notice 3880 of 2026 (official PDF).",
+      "id": "za-ai-policy-framework",
+      "name": "South Africa National AI Policy Framework and Draft National AI Policy",
+      "shortName": "SA AI Policy Framework",
+      "country": "southafrica",
+      "type": "Strategy",
+      "status": "Draft",
+      "statusDate": "2026-04-10",
+      "officialUrl": "https://www.gov.za/sites/default/files/gcis_document/202604/54477gen3880.pdf",
+      "summary": "The Department of Communications and Digital Technologies published a non-binding AI Policy Framework in August 2024. Building on 32 submissions, a Draft National AI Policy was gazetted in April 2026 for public comment. Neither is yet a binding AI act; POPIA governs personal data."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2021-07-01",
+          "event": "Fully in force"
+        }
+      ],
+      "scope": [
+        "Responsible parties processing personal information in South Africa"
+      ],
+      "obligations": [
+        {
+          "text": "Allow data subjects to object to automated decisions with legal or similar effect.",
+          "article": "s. 71"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Official POPIA resource.",
+      "id": "za-popia",
+      "name": "Protection of Personal Information Act (POPIA)",
+      "shortName": "POPIA",
+      "country": "southafrica",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2021-07-01",
+      "officialUrl": "https://popia.co.za/",
+      "summary": "South Africa’s data-protection law applies to AI systems processing personal information and grants rights against solely automated decisions."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2024-01-01",
+          "event": "Strategy launched"
+        }
+      ],
+      "scope": [
+        "Nigerian public and private sectors"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Nigeria Information and Communications Technology official portal.",
+      "id": "ng-ai-strategy",
+      "name": "National Artificial Intelligence Strategy (Nigeria)",
+      "shortName": "Nigeria AI Strategy",
+      "country": "nigeria",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2024-01-01",
+      "officialUrl": "https://www.nicn.gov.ng/",
+      "summary": "Nigeria released a national AI strategy in 2024 to drive AI adoption, talent development and governance, working alongside its data-protection regime."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2023-06-12",
+          "event": "Signed into law"
+        }
+      ],
+      "scope": [
+        "Data controllers and processors in Nigeria"
+      ],
+      "obligations": [
+        {
+          "text": "Provide for the right not to be subject to solely automated decisions with legal effects.",
+          "article": "s. 37"
+        }
+      ],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Nigeria Data Protection Commission official PDF.",
+      "id": "ng-ndpa",
+      "name": "Nigeria Data Protection Act 2023",
+      "shortName": "Nigeria NDPA",
+      "country": "nigeria",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2023-06-12",
+      "officialUrl": "https://ndpc.gov.ng/Media/Documents/NDPA%202023%20LAW.pdf",
+      "summary": "The NDPA governs personal-data processing in Nigeria, applying to AI systems, and grants data-subject rights including protection against solely automated decisions."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2025-01-01",
+          "event": "Strategy development advanced"
+        }
+      ],
+      "scope": [
+        "Kenyan public and private sectors"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Ministry of Information, Communications and Digital Economy.",
+      "id": "ke-ai-strategy",
+      "name": "Kenya National Artificial Intelligence Strategy 2025-2030",
+      "shortName": "Kenya AI Strategy",
+      "country": "kenya",
+      "type": "Strategy",
+      "status": "In force",
+      "statusDate": "2025-01-01",
+      "officialUrl": "https://www.ict.go.ke/",
+      "summary": "Kenya is developing a 2025-2030 national AI strategy to guide AI adoption, skills and governance within its existing data-protection framework."
+    },
+    {
+      "lastVerified": "2026-12-10",
+      "statusNote": "",
+      "statusSource": "",
+      "keyDates": [
+        {
+          "date": "2019-11-08",
+          "event": "Assented to"
+        }
+      ],
+      "scope": [
+        "Data controllers and processors in Kenya"
+      ],
+      "obligations": [],
+      "penalties": "See official text for applicable penalties.",
+      "sources": [],
+      "stale": false,
+      "officialLabel": "Office of the Data Protection Commissioner official site.",
+      "id": "ke-data-protection",
+      "name": "Data Protection Act, 2019 (Kenya)",
+      "shortName": "Kenya Data Protection Act",
+      "country": "kenya",
+      "type": "Law",
+      "status": "In force",
+      "statusDate": "2019-11-08",
+      "officialUrl": "https://www.odpc.go.ke/",
+      "summary": "Kenya’s data-protection law governs AI systems processing personal data and is enforced by the Office of the Data Protection Commissioner."
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "eu-vs-us",
+      "a": "eu",
+      "b": "us",
+      "focus": "Comprehensive EU regulation vs. US patchwork",
+      "intro": "The EU applies a single horizontal AI Act; the United States relies on executive policy and state laws.",
+      "dimensions": [
+        {
+          "label": "Regulatory model",
+          "a": "Horizontal, risk-based regulation",
+          "b": "Sectoral + state patchwork"
+        },
+        {
+          "label": "Binding national AI law",
+          "a": "Yes — Regulation (EU) 2024/1689",
+          "b": "No federal AI statute"
+        },
+        {
+          "label": "High-risk duties",
+          "a": "Detailed obligations (Art. 9-15)",
+          "b": "State-level, e.g. Colorado"
+        },
+        {
+          "label": "Max penalty",
+          "a": "€35m / 7% turnover",
+          "b": "Varies by state"
+        },
+        {
+          "label": "Status",
+          "a": "In force (phased)",
+          "b": "Mixed"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-china",
+      "a": "eu",
+      "b": "china",
+      "focus": "Risk-based act vs. sectoral measures",
+      "intro": "The EU uses one cross-sector regulation; China uses targeted administrative measures.",
+      "dimensions": [
+        {
+          "label": "Regulatory model",
+          "a": "Horizontal regulation",
+          "b": "Sectoral administrative measures"
+        },
+        {
+          "label": "Generative AI rules",
+          "a": "Transparency and GPAI duties",
+          "b": "Dedicated GenAI interim measures"
+        },
+        {
+          "label": "Content labelling",
+          "a": "Machine-readable + deepfake labels",
+          "b": "Explicit labels + metadata"
+        },
+        {
+          "label": "Max penalty",
+          "a": "€35m / 7% turnover",
+          "b": "Suspension of service, warning, rectification"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-uk",
+      "a": "eu",
+      "b": "uk",
+      "focus": "Two European approaches",
+      "intro": "The EU adopted a horizontal AI Act; the UK keeps a pro-innovation, regulator-led model.",
+      "dimensions": [
+        {
+          "label": "Regulatory model",
+          "a": "Horizontal, prescriptive",
+          "b": "Sector-led, principles-based"
+        },
+        {
+          "label": "Binding AI law",
+          "a": "EU AI Act",
+          "b": "No dedicated AI act"
+        },
+        {
+          "label": "Enforcement",
+          "a": "Market surveillance authorities",
+          "b": "Existing regulators (Ofcom, ICO)"
+        },
+        {
+          "label": "Max penalty",
+          "a": "€35m / 7% turnover",
+          "b": "Up to £18m / 10% (Online Safety Act)"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-korea",
+      "a": "eu",
+      "b": "korea",
+      "focus": "The two comprehensive AI acts",
+      "intro": "The EU AI Act and Korea’s AI Basic Act are the world’s two comprehensive horizontal AI laws.",
+      "dimensions": [
+        {
+          "label": "In force",
+          "a": "2024 (phased to 2027)",
+          "b": "January 2026"
+        },
+        {
+          "label": "Risk tiers",
+          "a": "Unacceptable/high/transparency/minimal",
+          "b": "High-impact + generative transparency"
+        },
+        {
+          "label": "GPAI rules",
+          "a": "Dedicated obligations",
+          "b": "Addressed via transparency"
+        },
+        {
+          "label": "Max penalty",
+          "a": "€35m / 7% turnover",
+          "b": "KRW 30m"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-japan",
+      "a": "eu",
+      "b": "japan",
+      "focus": "Regulation vs. promotion",
+      "intro": "The EU regulates by risk; Japan promotes adoption with guidelines and existing law.",
+      "dimensions": [
+        {
+          "label": "Regulatory model",
+          "a": "Binding risk-based regulation",
+          "b": "Promotion + soft law"
+        },
+        {
+          "label": "High-risk obligations",
+          "a": "Detailed",
+          "b": "Guidance-based"
+        },
+        {
+          "label": "G7 heritage",
+          "a": "Participates",
+          "b": "Hiroshima AI Process lead"
+        },
+        {
+          "label": "Status",
+          "a": "In force (phased)",
+          "b": "In force (2025)"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-canada",
+      "a": "eu",
+      "b": "canada",
+      "focus": "Enacted vs. lapsed",
+      "intro": "The EU enacted a comprehensive AI act; Canada’s AIDA lapsed in 2025.",
+      "dimensions": [
+        {
+          "label": "Federal AI law",
+          "a": "In force",
+          "b": "None — AIDA lapsed Jan 2025"
+        },
+        {
+          "label": "Privacy law",
+          "a": "GDPR",
+          "b": "PIPEDA / provincial laws"
+        },
+        {
+          "label": "Voluntary code",
+          "a": "AI Pact",
+          "b": "Voluntary Code of Conduct"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-brazil",
+      "a": "eu",
+      "b": "brazil",
+      "focus": "Enacted vs. pending",
+      "intro": "The EU AI Act is law; Brazil’s PL 2338/2023 passed the Senate but is not yet enacted.",
+      "dimensions": [
+        {
+          "label": "Status",
+          "a": "In force (phased)",
+          "b": "Proposed — Senate passed 2024"
+        },
+        {
+          "label": "Risk model",
+          "a": "Four tiers",
+          "b": "Three tiers (proposed)"
+        },
+        {
+          "label": "Max penalty",
+          "a": "€35m / 7% turnover",
+          "b": "BRL 50m / 2% (proposed)"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-india",
+      "a": "eu",
+      "b": "india",
+      "focus": "AI act vs. data law",
+      "intro": "The EU regulates AI directly; India currently relies mainly on data-protection law.",
+      "dimensions": [
+        {
+          "label": "Binding AI law",
+          "a": "Yes",
+          "b": "No dedicated AI act"
+        },
+        {
+          "label": "Data law",
+          "a": "GDPR",
+          "b": "DPDP Act + Rules 2025"
+        },
+        {
+          "label": "Generative AI",
+          "a": "GPAI + transparency duties",
+          "b": "Mission- and guidance-led"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-australia",
+      "a": "eu",
+      "b": "australia",
+      "focus": "Horizontal act vs. technology-neutral plan",
+      "intro": "The EU enacted the AI Act; Australia’s 2025 National AI Plan favours existing laws.",
+      "dimensions": [
+        {
+          "label": "Regulatory model",
+          "a": "Horizontal regulation",
+          "b": "Technology-neutral, existing law"
+        },
+        {
+          "label": "Mandatory guardrails",
+          "a": "High-risk obligations",
+          "b": "Proposal not proceeded with"
+        },
+        {
+          "label": "Voluntary standards",
+          "a": "AI Pact",
+          "b": "Voluntary AI Safety Standard"
+        }
+      ]
+    },
+    {
+      "id": "eu-vs-singapore",
+      "a": "eu",
+      "b": "singapore",
+      "focus": "Binding law vs. soft law",
+      "intro": "The EU uses binding regulation; Singapore is a leading soft-law and governance-framework jurisdiction.",
+      "dimensions": [
+        {
+          "label": "Regulatory model",
+          "a": "Binding regulation",
+          "b": "Voluntary frameworks"
+        },
+        {
+          "label": "Key instrument",
+          "a": "EU AI Act",
+          "b": "Model AI Governance Framework"
+        },
+        {
+          "label": "Testing tools",
+          "a": "Conformity assessment",
+          "b": "AI Verify"
+        }
+      ]
+    },
+    {
+      "id": "us-vs-china",
+      "a": "us",
+      "b": "china",
+      "focus": "Two major AI powers",
+      "intro": "The US mixes federal policy and state laws; China uses targeted national administrative measures.",
+      "dimensions": [
+        {
+          "label": "Federal/national law",
+          "a": "No federal AI statute",
+          "b": "Sectoral measures"
+        },
+        {
+          "label": "Generative AI rules",
+          "a": "State laws + voluntary commitments",
+          "b": "GenAI interim measures (2023)"
+        },
+        {
+          "label": "Content labelling",
+          "a": "SB 942 provenance (California)",
+          "b": "2025 labelling measures"
+        },
+        {
+          "label": "Approach",
+          "a": "Innovation-led",
+          "b": "Development + security balance"
+        }
+      ]
+    },
+    {
+      "id": "us-vs-uk",
+      "a": "us",
+      "b": "uk",
+      "focus": "Leadership policy vs. sector regulation",
+      "intro": "Both favour innovation, but through different institutions.",
+      "dimensions": [
+        {
+          "label": "Federal law",
+          "a": "EO-driven + states",
+          "b": "Acts of Parliament"
+        },
+        {
+          "label": "Online safety",
+          "a": "State-level",
+          "b": "Online Safety Act 2023"
+        },
+        {
+          "label": "AI-specific act",
+          "a": "No",
+          "b": "No"
+        }
+      ]
+    },
+    {
+      "id": "us-vs-canada",
+      "a": "us",
+      "b": "canada",
+      "focus": "Two North American neighbours",
+      "intro": "Both lack a federal AI statute; the US has state laws while Canada relies on provinces and privacy law.",
+      "dimensions": [
+        {
+          "label": "Federal AI law",
+          "a": "None",
+          "b": "None — AIDA lapsed"
+        },
+        {
+          "label": "Subnational",
+          "a": "Colorado, California, Texas",
+          "b": "Quebec Law 25, Ontario Bill 194"
+        },
+        {
+          "label": "Voluntary code",
+          "a": "Voluntary commitments",
+          "b": "Voluntary Code of Conduct"
+        }
+      ]
+    },
+    {
+      "id": "us-vs-brazil",
+      "a": "us",
+      "b": "brazil",
+      "focus": "Patchwork vs. pending comprehensive bill",
+      "intro": "The US has enacted state laws; Brazil’s comprehensive bill awaits the Chamber of Deputies.",
+      "dimensions": [
+        {
+          "label": "Comprehensive law",
+          "a": "No",
+          "b": "Pending (PL 2338)"
+        },
+        {
+          "label": "Enacted instruments",
+          "a": "State laws",
+          "b": "LGPD"
+        },
+        {
+          "label": "Risk tiers",
+          "a": "Varies",
+          "b": "Three (proposed)"
+        }
+      ]
+    },
+    {
+      "id": "china-vs-korea",
+      "a": "china",
+      "b": "korea",
+      "focus": "Sectoral measures vs. framework act",
+      "intro": "China regulates by instrument; Korea enacted a horizontal framework act effective 2026.",
+      "dimensions": [
+        {
+          "label": "Model",
+          "a": "Sectoral measures",
+          "b": "Comprehensive framework act"
+        },
+        {
+          "label": "Generative AI",
+          "a": "Dedicated interim measures",
+          "b": "Transparency duties"
+        },
+        {
+          "label": "In force",
+          "a": "2022-2025 measures",
+          "b": "January 2026"
+        }
+      ]
+    },
+    {
+      "id": "china-vs-japan",
+      "a": "china",
+      "b": "japan",
+      "focus": "Binding measures vs. promotion law",
+      "intro": "China’s measures impose duties; Japan’s 2025 law focuses on promotion and guidelines.",
+      "dimensions": [
+        {
+          "label": "Model",
+          "a": "Administrative measures",
+          "b": "Promotion law + guidelines"
+        },
+        {
+          "label": "Enforcement",
+          "a": "CAC and ministries",
+          "b": "Ministry guidance"
+        },
+        {
+          "label": "Risk approach",
+          "a": "Content and data controls",
+          "b": "Light-touch"
+        }
+      ]
+    },
+    {
+      "id": "korea-vs-japan",
+      "a": "korea",
+      "b": "japan",
+      "focus": "Two East Asian models",
+      "intro": "Korea enacted a comprehensive AI act; Japan chose a promotion-led law.",
+      "dimensions": [
+        {
+          "label": "Comprehensive act",
+          "a": "Yes (2026)",
+          "b": "Promotion law (2025)"
+        },
+        {
+          "label": "High-risk duties",
+          "a": "Yes",
+          "b": "Guidance-based"
+        },
+        {
+          "label": "Penalties",
+          "a": "Up to KRW 30m",
+          "b": "Existing laws"
+        }
+      ]
+    },
+    {
+      "id": "uk-vs-canada",
+      "a": "uk",
+      "b": "canada",
+      "focus": "Common-law approaches",
+      "intro": "Neither has a dedicated AI act; both rely on existing regulators and data law.",
+      "dimensions": [
+        {
+          "label": "AI act",
+          "a": "No",
+          "b": "No — AIDA lapsed"
+        },
+        {
+          "label": "Key law",
+          "a": "Online Safety Act 2023",
+          "b": "PIPEDA / provincial laws"
+        },
+        {
+          "label": "Regulator",
+          "a": "Ofcom / ICO",
+          "b": "OPC / provinces"
+        }
+      ]
+    },
+    {
+      "id": "japan-vs-singapore",
+      "a": "japan",
+      "b": "singapore",
+      "focus": "Two pro-innovation frameworks",
+      "intro": "Both emphasise governance frameworks and international standard-setting.",
+      "dimensions": [
+        {
+          "label": "Model",
+          "a": "Promotion law + guidelines",
+          "b": "Voluntary frameworks"
+        },
+        {
+          "label": "International role",
+          "a": "Hiroshima AI Process",
+          "b": "AI Verify / MGF"
+        },
+        {
+          "label": "Binding AI law",
+          "a": "Promotion law",
+          "b": "No"
+        }
+      ]
+    },
+    {
+      "id": "india-vs-brazil",
+      "a": "india",
+      "b": "brazil",
+      "focus": "Data laws as the AI baseline",
+      "intro": "Both currently regulate AI mainly through data-protection law while AI bills develop.",
+      "dimensions": [
+        {
+          "label": "Data law",
+          "a": "DPDP Act + Rules 2025",
+          "b": "LGPD"
+        },
+        {
+          "label": "AI bill",
+          "a": "No general AI law",
+          "b": "PL 2338 pending"
+        },
+        {
+          "label": "Max penalty",
+          "a": "INR 250 crore",
+          "b": "BRL 50m (proposed AI bill)"
+        }
+      ]
+    },
+    {
+      "id": "australia-vs-newzealand",
+      "a": "australia",
+      "b": "newzealand",
+      "focus": "Aligned trans-Tasman approaches",
+      "intro": "Both use existing law, voluntary standards and national AI strategies.",
+      "dimensions": [
+        {
+          "label": "AI act",
+          "a": "No",
+          "b": "No"
+        },
+        {
+          "label": "Voluntary instrument",
+          "a": "Voluntary AI Safety Standard",
+          "b": "Algorithm Charter"
+        },
+        {
+          "label": "National strategy",
+          "a": "National AI Plan 2025",
+          "b": "National AI Strategy 2025"
+        }
+      ]
+    },
+    {
+      "id": "uae-vs-saudi",
+      "a": "uae",
+      "b": "saudi",
+      "focus": "Gulf AI strategies",
+      "intro": "Both combine national AI strategies with data-protection law and ethical guidance.",
+      "dimensions": [
+        {
+          "label": "AI strategy",
+          "a": "AI Strategy 2031",
+          "b": "Vision 2030 / NSDAI"
+        },
+        {
+          "label": "Binding data law",
+          "a": "Federal PDPL 2021",
+          "b": "PDPL (enforced 2024)"
+        },
+        {
+          "label": "Binding AI-specific rule",
+          "a": "DIFC Regulation 10",
+          "b": "None"
+        }
+      ]
+    },
+    {
+      "id": "canada-vs-australia",
+      "a": "canada",
+      "b": "australia",
+      "focus": "Voluntary codes and no federal act",
+      "intro": "Both lack a federal AI statute and emphasise voluntary frameworks.",
+      "dimensions": [
+        {
+          "label": "Federal AI law",
+          "a": "AIDA lapsed",
+          "b": "No"
+        },
+        {
+          "label": "Voluntary code",
+          "a": "Voluntary Code of Conduct",
+          "b": "AI Safety Standard"
+        },
+        {
+          "label": "Subnational",
+          "a": "Quebec, Ontario",
+          "b": "State/territory-level"
+        }
+      ]
+    },
+    {
+      "id": "france-vs-germany",
+      "a": "france",
+      "b": "germany",
+      "focus": "EU implementation in two member states",
+      "intro": "France and Germany both apply the EU AI Act directly with national implementation.",
+      "dimensions": [
+        {
+          "label": "EU AI Act",
+          "a": "Applies directly",
+          "b": "Applies directly"
+        },
+        {
+          "label": "National authority",
+          "a": "Ministry / CNIL",
+          "b": "BMWK / BfDI"
+        },
+        {
+          "label": "National AI strategy",
+          "a": "Yes (2021 update)",
+          "b": "Yes (2020)"
+        }
+      ]
+    },
+    {
+      "id": "italy-vs-spain",
+      "a": "italy",
+      "b": "spain",
+      "focus": "Two Southern European AI models",
+      "intro": "Italy enacted a national AI law; Spain established a dedicated supervisory agency.",
+      "dimensions": [
+        {
+          "label": "National AI law",
+          "a": "Law 1146-B (2025)",
+          "b": "No"
+        },
+        {
+          "label": "Supervisor",
+          "a": "AgID / ACN",
+          "b": "AESIA"
+        },
+        {
+          "label": "EU AI Act",
+          "a": "Applies",
+          "b": "Applies"
+        }
+      ]
+    },
+    {
+      "id": "netherlands-vs-spain",
+      "a": "netherlands",
+      "b": "spain",
+      "focus": "Algorithmic oversight traditions",
+      "intro": "The Netherlands brings algorithmic oversight experience; Spain created AESIA.",
+      "dimensions": [
+        {
+          "label": "Oversight body",
+          "a": "Autoriteit Persoonsgegevens",
+          "b": "AESIA"
+        },
+        {
+          "label": "Algorithm register",
+          "a": "Yes",
+          "b": "Emerging"
+        },
+        {
+          "label": "Sandbox",
+          "a": "Yes",
+          "b": "Yes"
+        }
+      ]
+    },
+    {
+      "id": "singapore-vs-indonesia",
+      "a": "singapore",
+      "b": "indonesia",
+      "focus": "Soft law vs. indirect regulation",
+      "intro": "Singapore issues governance frameworks; Indonesia regulates AI indirectly through electronic-system and data rules.",
+      "dimensions": [
+        {
+          "label": "Model",
+          "a": "Voluntary frameworks",
+          "b": "Indirect / sectoral"
+        },
+        {
+          "label": "Key instrument",
+          "a": "MGF for GenAI",
+          "b": "PDP Law + SE 9/2023"
+        },
+        {
+          "label": "Binding AI law",
+          "a": "No",
+          "b": "No"
+        }
+      ]
+    },
+    {
+      "id": "southafrica-vs-nigeria",
+      "a": "southafrica",
+      "b": "nigeria",
+      "focus": "Two African AI strategies",
+      "intro": "Both released national AI strategies and rely on data-protection law.",
+      "dimensions": [
+        {
+          "label": "AI strategy",
+          "a": "2024 policy framework",
+          "b": "2024 national strategy"
+        },
+        {
+          "label": "Data law",
+          "a": "POPIA",
+          "b": "NDPA 2023"
+        },
+        {
+          "label": "AI act",
+          "a": "No",
+          "b": "No"
+        }
+      ]
+    },
+    {
+      "id": "brazil-vs-mexico",
+      "a": "brazil",
+      "b": "mexico",
+      "focus": "Latin American AI bills",
+      "intro": "Both have comprehensive AI bills under discussion and no enacted general AI law.",
+      "dimensions": [
+        {
+          "label": "AI bill",
+          "a": "PL 2338 (Senate passed)",
+          "b": "Federal AI Bill pending"
+        },
+        {
+          "label": "Data law",
+          "a": "LGPD",
+          "b": "LFPDPPP 2025"
+        },
+        {
+          "label": "Status",
+          "a": "Proposed",
+          "b": "Proposed"
+        }
+      ]
+    },
+    {
+      "id": "switzerland-vs-israel",
+      "a": "switzerland",
+      "b": "israel",
+      "focus": "Sectoral governance in Europe and Middle East",
+      "intro": "Both rely on existing law and sectoral governance rather than a horizontal AI act.",
+      "dimensions": [
+        {
+          "label": "AI act",
+          "a": "No",
+          "b": "No"
+        },
+        {
+          "label": "Data law",
+          "a": "Revised FADP",
+          "b": "Privacy Protection Law"
+        },
+        {
+          "label": "CoE AI Convention",
+          "a": "Participant",
+          "b": "Non-member"
+        }
+      ]
+    }
+  ],
+  "factCheckSample": [
+    {
+      "id": "eu-ai-act",
+      "what": "CELEX number, adoption/publication dates, phased dates, fine tiers"
+    },
+    {
+      "id": "cn-genai-interim",
+      "what": "Order No. 15, publication and effective dates"
+    },
+    {
+      "id": "us-eo14179",
+      "what": "EO number, signing date, revocation of EO 14110"
+    },
+    {
+      "id": "us-colorado-ai",
+      "what": "SB24-205 signing and original effective date"
+    },
+    {
+      "id": "uk-online-safety",
+      "what": "Act chapter, Royal Assent, penalty cap"
+    },
+    {
+      "id": "uk-dua",
+      "what": "Royal Assent 19 Jun 2025, staged commencement"
+    },
+    {
+      "id": "jp-ai-act",
+      "what": "Act No. 53 of 2025, promulgation and effect"
+    },
+    {
+      "id": "kr-ai-basic-act",
+      "what": "Act No. 20676, 22 Jan 2026 effect, penalty cap"
+    },
+    {
+      "id": "ca-aida",
+      "what": "Lapsed at prorogation 5 Jan 2025"
+    },
+    {
+      "id": "ca-quebec-law25",
+      "what": "Automated-decision rights, penalty cap"
+    },
+    {
+      "id": "in-dpdp",
+      "what": "Assent 22 Aug 2023, Rules 13 Nov 2025"
+    },
+    {
+      "id": "it-ai-law",
+      "what": "Law 1146-B, 2025 parliamentary approval"
+    },
+    {
+      "id": "sg-mgf-genai",
+      "what": "Final release 30 May 2024, nine dimensions"
+    },
+    {
+      "id": "br-pl2338",
+      "what": "Senate approval 10 Dec 2024, Chamber stage"
+    },
+    {
+      "id": "au-national-ai-plan",
+      "what": "Published 2 Dec 2025, no mandatory guardrails"
+    },
+    {
+      "id": "sa-pdpl",
+      "what": "Effective 14 Sep 2023, enforced 14 Sep 2024"
+    },
+    {
+      "id": "za-ai-policy-framework",
+      "what": "Published Aug 2024, DCDT"
+    },
+    {
+      "id": "us-nyc-ll144",
+      "what": "Bias audit requirement, enforcement date"
+    },
+    {
+      "id": "us-ca-sb942",
+      "what": "Provenance and detection tool duties"
+    },
+    {
+      "id": "nz-algorithm-charter",
+      "what": "Launched 28 Jul 2020, voluntary"
+    }
+  ]
+}
