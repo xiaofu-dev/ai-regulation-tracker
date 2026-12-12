@@ -70,6 +70,7 @@ function layout(title, body, { desc = '', path = '' } = {}) {
   <div>${esc(SITE.name)} — a free public reference for global AI policy. <a href="/about/">About &amp; methodology</a></div>
   <div style="margin-top:6px">${esc(SITE.disclaimer)} Data current as of ${esc(SITE.dataAsOf)}.</div>
 </div></footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "65fee6de60464f58b5085c7028fb7341"}'></script>
 </body>
 </html>`;
 }
@@ -309,6 +310,8 @@ function pageAbout() {
     </ul>
     <h2>Limitations</h2>
     <p>AI policy changes quickly. This site is a snapshot, not a live legal feed. Summary descriptions are written in plain language and are necessarily incomplete — always consult the official text.</p>
+    <h2>Privacy</h2>
+    <p>We use Cloudflare Web Analytics for anonymous, aggregate visit statistics. It does not use cookies and does not track individual visitors.</p>
     ${disclaimerBlock()}`;
   write('about/index.html', layout('About &amp; methodology', body, { desc: 'Sources and methodology.', path: '/about/' }));
 }
