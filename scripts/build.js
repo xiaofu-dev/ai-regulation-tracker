@@ -310,6 +310,8 @@ function pageAbout() {
     </ul>
     <h2>Limitations</h2>
     <p>AI policy changes quickly. This site is a snapshot, not a live legal feed. Summary descriptions are written in plain language and are necessarily incomplete — always consult the official text.</p>
+    <h2>Contact</h2>
+    <p>Questions or corrections? Email <a href="mailto:ai-regulation@x-f.ai">ai-regulation@x-f.ai</a>.</p>
     <h2>Privacy</h2>
     <p>We use Cloudflare Web Analytics for anonymous, aggregate visit statistics. It does not use cookies and does not track individual visitors.</p>
     ${disclaimerBlock()}`;
