@@ -71,6 +71,7 @@ ul.clean li{margin-bottom:6px}
 .pill{border:1px solid var(--line);background:var(--surface);border-radius:20px;padding:5px 13px;font-size:13px;cursor:pointer;color:var(--muted)}
 .pill.active{background:var(--brand);color:#fff;border-color:var(--brand)}
 footer.site{border-top:1px solid var(--line);background:var(--surface);padding:24px 0;color:var(--muted);font-size:13px}
+footer.site a{text-decoration:underline;text-underline-offset:2px}
 .timeline{border-left:2px solid var(--line);margin-left:8px;padding-left:22px}
 .tl-item{position:relative;margin-bottom:20px}
 .tl-item:before{content:"";position:absolute;left:-29px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--brand);border:2px solid var(--surface)}
