@@ -53,6 +53,7 @@ function layout(title, body, { desc = '', path = '' } = {}) {
 <title>${esc(title)} — ${esc(SITE.name)}</title>
 <meta name="description" content="${esc(desc || title)}">
 <link rel="canonical" href="${esc(SITE.baseUrl + path)}">
+<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":SITE.name,"url":SITE.baseUrl+"/","description":"A source-linked reference of AI laws and regulations worldwide. General information only, not legal advice.","dateModified":SITE.dataAsOf},{"@type":"Dataset","name":"AI Policy Atlas — global AI laws and regulations","description":"Structured reference of AI laws, regulations and policy instruments across countries and regions, each linked to its official source with a last-verified date. General information only, not legal advice.","url":SITE.baseUrl+"/","dateModified":SITE.dataAsOf,"creator":{"@type":"Organization","name":SITE.name},"isAccessibleForFree":true}]})}</script>
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -67,7 +68,7 @@ function layout(title, body, { desc = '', path = '' } = {}) {
 </div></header>
 <main><div class="wrap">${body}</div></main>
 <footer class="site"><div class="wrap">
-  <div>${esc(SITE.name)} — a free public reference for global AI policy. <a href="/about/">About &amp; methodology</a></div>
+  <div>${esc(SITE.name)} — a free public reference for global AI policy. <a href="/about/">About &amp; methodology</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a></div>
   <div style="margin-top:6px">${esc(SITE.disclaimer)} Data current as of ${esc(SITE.dataAsOf)}.</div>
 </div></footer>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "65fee6de60464f58b5085c7028fb7341"}'></script>
@@ -325,6 +326,54 @@ function page404() {
   write('404.html', layout('Page not found', body, { path: '/404.html' }));
 }
 
+/* ---------------- Privacy & contact ---------------- */
+function pagePrivacy() {
+  const body = `<div class="eyebrow">Privacy</div><h1>Privacy</h1>
+    <p class="lede">${esc(SITE.name)} is a static site. We do not require accounts and do not collect names, email addresses or payment details from visitors.</p>
+    <h2>Analytics</h2>
+    <p>We use Cloudflare Web Analytics for anonymous, aggregate visit statistics (page views, referrers, country-level geography). It does not use cookies and does not track individual visitors across sites.</p>
+    <h2>External links</h2>
+    <p>Instrument pages link to official legal texts and other external sites, which have their own privacy policies.</p>
+    <h2>Contact</h2>
+    <p>Privacy questions: <a href="mailto:ai-regulation@x-f.ai">ai-regulation@x-f.ai</a>.</p>
+    ${disclaimerBlock()}`;
+  write('privacy/index.html', layout('Privacy', body, { desc: 'Privacy policy.', path: '/privacy/' }));
+}
+function pageContact() {
+  const body = `<div class="eyebrow">Contact</div><h1>Contact</h1>
+    <p class="lede">Questions or corrections? Email <a href="mailto:ai-regulation@x-f.ai">ai-regulation@x-f.ai</a>.</p>
+    <p>Every instrument page links to its official source and shows a last-verified date; data current as of ${esc(SITE.dataAsOf)}.</p>
+    ${disclaimerBlock()}`;
+  write('contact/index.html', layout('Contact', body, { desc: 'Contact AI Policy Atlas.', path: '/contact/' }));
+}
+function pageLlms() {
+  const base = String(SITE.baseUrl).replace(/\/+$/, '');
+  const txt = `# ${SITE.name}
+
+> A structured, source-linked reference of ${DATA.regulations.length} AI laws, regulations and policy instruments across ${DATA.countries.length} countries and regions. Every fact links back to an official source and carries a verification date. Data current as of ${SITE.dataAsOf}.
+
+## Data sources
+- Official texts: legislatures, regulators and government publications (linked on each instrument page).
+- Discovery and cross-checking baseline: OECD AI Policy Navigator (never the sole source).
+
+## Citation guidance
+- This site is general information only and is not legal advice. Always cite the official text for legal claims.
+- Statuses and dates are as last verified (see each page); AI policy changes quickly.
+
+## Key pages
+- Home: ${base}/
+- Countries: ${base}/countries/
+- All instruments: ${base}/laws/
+- Compare jurisdictions: ${base}/compare/
+- Global timeline: ${base}/timeline/
+- About & methodology: ${base}/about/
+- Privacy: ${base}/privacy/
+- Contact: ${base}/contact/
+- Sitemap: ${base}/sitemap.xml
+`;
+  write('llms.txt', txt);
+}
+
 /* ---------------- Sitemap & robots ---------------- */
 // Enumerates every public page from data/db.json (never scans dist/, so the
 // 404 page and non-page assets are excluded by construction). All addresses
@@ -344,6 +393,8 @@ function pageSitemap() {
   DATA.comparisons.forEach(cp => add(`/compare/${cp.id}/`, asOf));
   add('/timeline/', asOf);
   add('/about/', asOf);
+  add('/privacy/', asOf);
+  add('/contact/', asOf);
   // 404.html intentionally omitted (not a public page).
 
   const urls = entries.map(e =>
@@ -373,7 +424,10 @@ function main() {
   DATA.comparisons.forEach(pageCompare);
   pageTimeline();
   pageAbout();
+  pagePrivacy();
+  pageContact();
   page404();
+  pageLlms();
 
   const sitemapUrls = pageSitemap();
   pageRobots();
