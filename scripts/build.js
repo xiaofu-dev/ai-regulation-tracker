@@ -79,6 +79,12 @@ function layout(title, body, { desc = '', path = '' } = {}) {
 function disclaimerBlock() {
   return `<div class="disclaimer"><strong>Not legal advice.</strong> ${esc(SITE.disclaimer)} Always read the official text linked on this page and consult a qualified professional before making decisions.</div>`;
 }
+function dateLabel(k) {
+  // keyDates carry an explicit kind (Signed / Entry into force / Application /
+  // Rules effective ...) so signing, commencement, application and rule dates
+  // are never conflated on the page.
+  return `${k.kind ? `<strong>${esc(k.kind)}:</strong> ` : ''}${esc(k.event)}`;
+}
 function verifiedLine(reg) {
   return `<span class="verified"><span class="dot"></span> Last verified ${esc(reg.lastVerified)} · <a href="${esc(reg.officialUrl)}" target="_blank" rel="noopener">Official source</a></span>`;
 }
@@ -105,7 +111,8 @@ function pageHome() {
 
   const recentRows = recent.map(r => {
     const c = countryById(r.country);
-    return `<tr><td><a href="/law/${r.id}/">${esc(r.shortName || r.name)}</a></td>
+    const searchTerms = [r.name, r.shortName, r.type, r.status, c ? c.name : r.country, ...(r.aliases || [])].filter(Boolean).join(' ');
+    return `<tr data-search="${esc(searchTerms.toLowerCase())}"><td><a href="/law/${r.id}/">${esc(r.shortName || r.name)}</a></td>
       <td>${esc(c ? c.name : r.country)}</td><td>${statusTag(r.status)}</td><td>${esc(r.lastVerified)}</td></tr>`;
   }).join('');
 
@@ -160,7 +167,7 @@ function pageCountry(c) {
   const dates = [];
   regs.forEach(r => r.keyDates.forEach(k => dates.push({ ...k, law: r.shortName || r.name, lawId: r.id })));
   dates.sort((a, b) => (a.date || '').localeCompare(b.date || ''));
-  const tl = dates.map(k => `<div class="tl-item"><div class="tl-date">${esc(k.date)}</div><div><a href="/law/${k.lawId}/">${esc(k.law)}</a> — ${esc(k.event)}</div></div>`).join('');
+  const tl = dates.map(k => `<div class="tl-item"><div class="tl-date">${esc(k.date)}</div><div><a href="/law/${k.lawId}/">${esc(k.law)}</a> — ${dateLabel(k)}</div></div>`).join('');
   const regulators = (c.regulators || []).map(x => `<li>${esc(x)}</li>`).join('');
 
   const body = `
@@ -185,13 +192,14 @@ function pageCountry(c) {
 function pageLaws() {
   const rows = DATA.regulations.map(r => {
     const c = countryById(r.country);
-    return `<tr><td><a href="/law/${r.id}/">${esc(r.shortName || r.name)}</a></td>
+    const searchTerms = [r.name, r.shortName, r.type, r.status, c ? c.name : r.country, ...(r.aliases || [])].filter(Boolean).join(' ');
+    return `<tr data-search="${esc(searchTerms.toLowerCase())}"><td><a href="/law/${r.id}/">${esc(r.shortName || r.name)}</a></td>
       <td>${esc(c ? `${c.flag} ${c.name}` : r.country)}</td><td>${esc(r.type)}</td>
       <td>${statusTag(r.status)}</td><td>${esc(r.lastVerified)}</td></tr>`;
   }).join('');
   const body = `<div class="eyebrow">Database</div><h1>All instruments</h1>
     <p class="lede">${DATA.regulations.length} laws, regulations, standards and policy instruments, each linked to an official source.</p>
-    <input id="q" class="search" type="search" placeholder="Filter by name, jurisdiction or status…" aria-label="Filter instruments">
+    <input id="q" class="search" type="search" placeholder="Filter by name, bill number (e.g. SB26-189), jurisdiction or status…" aria-label="Filter instruments">
     <div class="card"><table class="table" id="tbl">
       <thead><tr><th>Instrument</th><th>Jurisdiction</th><th>Type</th><th>Status</th><th>Verified</th></tr></thead>
       <tbody>${rows}</tbody></table></div>
@@ -200,7 +208,8 @@ function pageLaws() {
     document.getElementById('q').addEventListener('input',function(){
       var v=this.value.toLowerCase();
       document.querySelectorAll('#tbl tbody tr').forEach(function(tr){
-        tr.style.display=tr.textContent.toLowerCase().indexOf(v)>-1?'':'none';
+        var hay=(tr.textContent+' '+(tr.getAttribute('data-search')||'')).toLowerCase();
+        tr.style.display=hay.indexOf(v)>-1?'':'none';
       });
     });</script>`;
   write('laws/index.html', layout('All instruments', body, { desc: 'Search all tracked AI laws and regulations.', path: '/laws/' }));
@@ -209,7 +218,7 @@ function pageLaws() {
 /* ---------------- Law page ---------------- */
 function pageLaw(r) {
   const c = countryById(r.country);
-  const dates = r.keyDates.map(k => `<div class="tl-item"><div class="tl-date">${esc(k.date)}</div><div>${esc(k.event)}</div></div>`).join('');
+  const dates = r.keyDates.map(k => `<div class="tl-item"><div class="tl-date">${esc(k.date)}</div><div>${dateLabel(k)}</div></div>`).join('');
   const scope = (r.scope || []).map(x => `<li>${esc(x)}</li>`).join('');
   const obligations = (r.obligations || []).map(o => `<li>${esc(o.text)}${o.article ? ` <span class="clause">[${esc(o.article)}]</span>` : ''}</li>`).join('');
   const sources = (r.sources || []).map(s => `<li><a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a></li>`).join('');
@@ -291,7 +300,7 @@ function pageTimeline() {
   years.forEach(y => {
     body += `<h2>${esc(y)}</h2><div class="card"><div class="timeline">` + cBy(y).map(k => {
       const c = countryById(k.country);
-      return `<div class="tl-item"><div class="tl-date">${esc(k.date)}</div><div><a href="/law/${k.lawId}/">${esc(k.law)}</a> ${c ? `<span class="note">· ${esc(c.name)}</span>` : ''} — ${esc(k.event)}</div></div>`;
+      return `<div class="tl-item"><div class="tl-date">${esc(k.date)}</div><div><a href="/law/${k.lawId}/">${esc(k.law)}</a> ${c ? `<span class="note">· ${esc(c.name)}</span>` : ''} — ${dateLabel(k)}</div></div>`;
     }).join('') + `</div></div>`;
   });
   body += disclaimerBlock();

@@ -2,7 +2,7 @@
   "site": {
     "name": "AI Policy Atlas",
     "baseUrl": "https://ai-regulation.x-f.ai",
-    "dataAsOf": "2026-12-10",
+    "dataAsOf": "2026-12-17",
     "version": "0.1.0",
     "disclaimer": "This site is provided for general information only and is not legal advice."
   },
@@ -554,43 +554,74 @@
       "summary": "China’s 2025 rules set uniform labelling duties for AI-generated text, images, audio and video, requiring both explicit labels and embedded metadata to make synthetic content identifiable."
     },
     {
-      "lastVerified": "2026-12-10",
-      "statusNote": "Entered into force 1 Aug 2024; obligations apply in phases through 2027.",
-      "statusSource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+      "lastVerified": "2026-12-17",
+      "statusNote": "Entered into force 1 Aug 2024; amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI), in force 27 July 2026, which deferred the high-risk application dates (see key dates). Obligations apply in phases; not all duties share one date.",
+      "statusSource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
       "keyDates": [
         {
           "date": "2024-06-13",
-          "event": "Adopted",
+          "kind": "Adopted (signed)",
+          "event": "Regulation (EU) 2024/1689 adopted",
           "global": true
         },
         {
           "date": "2024-07-12",
-          "event": "Published in Official Journal",
+          "kind": "Published",
+          "event": "Published in the Official Journal",
           "global": true
         },
         {
           "date": "2024-08-01",
-          "event": "Entered into force",
+          "kind": "Entry into force",
+          "event": "AI Act entered into force",
           "global": true
         },
         {
           "date": "2025-02-02",
+          "kind": "Application",
           "event": "Prohibitions and AI literacy apply",
           "global": true
         },
         {
           "date": "2025-08-02",
+          "kind": "Application",
           "event": "GPAI obligations and governance apply",
           "global": true
         },
         {
-          "date": "2026-08-02",
-          "event": "Transparency rules and most other provisions apply",
+          "date": "2026-07-08",
+          "kind": "Adopted (signed)",
+          "event": "Amending Regulation (EU) 2026/1744 (Digital Omnibus on AI) adopted",
           "global": true
         },
         {
-          "date": "2027-08-02",
-          "event": "High-risk obligations for embedded systems apply",
+          "date": "2026-07-24",
+          "kind": "Published",
+          "event": "Regulation (EU) 2026/1744 published in the Official Journal",
+          "global": true
+        },
+        {
+          "date": "2026-07-27",
+          "kind": "Entry into force",
+          "event": "Regulation (EU) 2026/1744 entered into force",
+          "global": true
+        },
+        {
+          "date": "2026-08-02",
+          "kind": "Application",
+          "event": "General application date; transparency rules and most other provisions apply (high-risk dates deferred, see below)",
+          "global": true
+        },
+        {
+          "date": "2027-12-02",
+          "kind": "Application",
+          "event": "High-risk requirements and obligations apply to systems classified under Article 6(2) / Annex III (deferred by Regulation (EU) 2026/1744)",
+          "global": true
+        },
+        {
+          "date": "2028-08-02",
+          "kind": "Application",
+          "event": "High-risk requirements and obligations apply to product-related systems classified under Article 6(1) / Annex I (deferred by Regulation (EU) 2026/1744)",
           "global": true
         }
       ],
@@ -619,19 +650,27 @@
       ],
       "penalties": "Tiered: up to €35m or 7% of total worldwide annual turnover for prohibited practices; €15m/3% for other violations; €7.5m/1% for misleading information (Art. 99).",
       "sources": [
+        "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
         "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
       ],
-      "stale": true,
-      "officialLabel": "Official Journal text (CELEX 32024R1689).",
+      "stale": false,
+      "officialLabel": "Official Journal text (CELEX 32024R1689); amending Regulation (EU) 2026/1744 linked under Additional references. Timeline verified 2026-12-17.",
       "id": "eu-ai-act",
       "name": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)",
       "shortName": "EU AI Act",
       "country": "eu",
       "type": "Regulation",
       "status": "In force (phased)",
-      "statusDate": "2024-08-01",
+      "statusDate": "2026-07-27",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
-      "summary": "The EU AI Act is the first comprehensive horizontal AI regulation. It bans unacceptable practices, sets duties for high-risk systems, transparency duties for generative AI and content, and obligations for general-purpose AI models, with risk-based penalties up to 7% of global turnover."
+      "summary": "The EU AI Act is the first comprehensive horizontal AI regulation. It bans unacceptable practices, sets duties for high-risk systems, transparency duties for generative AI and content, and obligations for general-purpose AI models, with risk-based penalties up to 7% of global turnover. Regulation (EU) 2026/1744 deferred high-risk application to 2 Dec 2027 (Annex III) and 2 Aug 2028 (Annex I products).",
+      "aliases": [
+        "2026/1744",
+        "Digital Omnibus on AI",
+        "Regulation (EU) 2026/1744",
+        "Annex III",
+        "Annex I"
+      ]
     },
     {
       "lastVerified": "2026-12-10",
@@ -994,53 +1033,92 @@
       "summary": "The 2025 AI Action Plan, required by EO 14179, sets federal priorities on innovation, infrastructure and international AI leadership, organised around accelerating adoption, building infrastructure and leading globally."
     },
     {
-      "lastVerified": "2026-12-10",
-      "statusNote": "Enacted 2024; effective date has been delayed by subsequent legislation and remains subject to change.",
-      "statusSource": "",
+      "lastVerified": "2026-12-17",
+      "statusNote": "SB26-189 signed 14 May 2026; it repeals and reenacts the 2024 Colorado AI Act (SB24-205) framework. Main developer/deployer obligations apply from 1 Jan 2027; implementing rules 4 CCR 904-6 are listed as effective 14 Jan 2027.",
+      "statusSource": "https://leg.colorado.gov/bills/sb26-189",
       "keyDates": [
         {
           "date": "2024-05-17",
-          "event": "Signed by Governor",
+          "kind": "Signed",
+          "event": "SB24-205 (original Colorado AI Act) signed by the Governor",
           "global": true
         },
         {
-          "date": "2026-02-01",
-          "event": "Original effective date (subsequently delayed)",
+          "date": "2026-05-14",
+          "kind": "Signed",
+          "event": "SB26-189 signed by the Governor; repeals and reenacts the SB24-205 framework",
+          "global": true
+        },
+        {
+          "date": "2026-11-19",
+          "kind": "Rules adopted",
+          "event": "Implementing rules 4 CCR 904-6 adopted by the Department of Law",
+          "global": true
+        },
+        {
+          "date": "2027-01-01",
+          "kind": "Application",
+          "event": "Main SB26-189 developer and deployer obligations apply (consequential decisions on or after this date)",
+          "global": true
+        },
+        {
+          "date": "2027-01-14",
+          "kind": "Rules effective",
+          "event": "Implementing rules 4 CCR 904-6 effective (as listed on the Secretary of State eDocket, tracking no. 2026-00360)",
           "global": true
         }
       ],
       "scope": [
-        "Developers and deployers of high-risk AI systems in Colorado"
+        "Developers of covered ADMT used to materially influence consequential decisions in Colorado",
+        "Deployers of covered ADMT (including employers)",
+        "Consumers, employees and job applicants affected by consequential decisions"
       ],
       "obligations": [
         {
-          "text": "Use reasonable care to avoid algorithmic discrimination in high-risk systems.",
-          "article": "C.R.S. 6-1-1702"
+          "text": "From 1 Jan 2027, developers of covered ADMT must give deployers technical documentation (intended uses, training-data categories, known limitations, instructions for appropriate use and human review) and notify material updates.",
+          "article": "SB26-189"
         },
         {
-          "text": "Deployers must conduct annual impact assessments.",
-          "article": "C.R.S. 6-1-1703"
+          "text": "Deployers must give clear and conspicuous notice at the point of interaction with a covered ADMT.",
+          "article": "SB26-189"
         },
         {
-          "text": "Disclose known risks of algorithmic discrimination to the Attorney General and deployers.",
-          "article": "C.R.S. 6-1-1702"
+          "text": "Within 30 days after an adverse outcome, deployers must give a plain-language description of the covered ADMT’s role.",
+          "article": "SB26-189"
+        },
+        {
+          "text": "Consumers may request personal data, correction of factually incorrect data, and meaningful human review and reconsideration after an adverse outcome.",
+          "article": "SB26-189"
+        },
+        {
+          "text": "Developers and deployers must retain compliance records for at least 3 years.",
+          "article": "SB26-189"
         }
       ],
-      "penalties": "Violations are deceptive trade practices under the Colorado Consumer Protection Act; enforced exclusively by the Attorney General.",
+      "penalties": "Enforced by the Attorney General under the Colorado Consumer Protection Act; a violation is a deceptive trade practice. Before an action brought before 1 Jan 2030 the Attorney General must give 60 days’ notice and opportunity to cure where cure is possible. No new private right of action.",
       "sources": [
-        "https://leg.colorado.gov/bills/hb25b-1009"
+        "https://leg.colorado.gov/bills/sb24-205",
+        "https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360"
       ],
-      "stale": true,
-      "officialLabel": "Colorado General Assembly official bill page.",
+      "stale": false,
+      "officialLabel": "Colorado General Assembly official bill page for SB26-189; implementing-rules docket (4 CCR 904-6) linked under Additional references. Timeline verified 2026-12-17.",
       "id": "us-colorado-ai",
-      "name": "Colorado Senate Bill 24-205 — Consumer Protections for Artificial Intelligence",
-      "shortName": "Colorado AI Act",
+      "name": "Colorado Senate Bill 26-189 — Automated Decision-Making Technology in Consequential Decisions",
+      "shortName": "Colorado AI Act (SB26-189)",
       "country": "us",
       "type": "Law (state)",
-      "status": "Amended",
-      "statusDate": "2025-08-28",
-      "officialUrl": "https://leg.colorado.gov/bills/sb24-205",
-      "summary": "The first US state comprehensive AI law, imposing reasonable-care duties on developers and deployers of high-risk AI used in consequential decisions, with impact assessments and disclosure duties. Its original 1 February 2026 effective date was subsequently delayed; check current law."
+      "status": "Passed",
+      "statusDate": "2026-05-14",
+      "officialUrl": "https://leg.colorado.gov/bills/sb26-189",
+      "summary": "SB26-189 repeals and reenacts Colorado’s 2024 AI Act (SB24-205) as an automated decision-making technology (ADMT) law for consequential decisions in education, employment, housing, financial or lending services, insurance, health care and essential government services. From 1 Jan 2027 developers must document covered ADMT for deployers, and deployers owe consumer notice, post-adverse-outcome disclosure, data-correction and meaningful human-review rights.",
+      "aliases": [
+        "SB26-189",
+        "SB 26-189",
+        "SB24-205",
+        "ADMT",
+        "4 CCR 904-6",
+        "Automated Decision-Making Technology"
+      ]
     },
     {
       "lastVerified": "2026-12-10",
@@ -4154,7 +4232,7 @@
   "factCheckSample": [
     {
       "id": "eu-ai-act",
-      "what": "CELEX number, adoption/publication dates, phased dates, fine tiers"
+      "what": "CELEX number, adoption/publication/entry-into-force dates, Regulation (EU) 2026/1744 deferral (Annex III 2027-12-02, Annex I 2028-08-02), fine tiers"
     },
     {
       "id": "cn-genai-interim",
@@ -4166,7 +4244,7 @@
     },
     {
       "id": "us-colorado-ai",
-      "what": "SB24-205 signing and original effective date"
+      "what": "SB26-189 signing 2026-05-14, obligations from 2027-01-01, rules 4 CCR 904-6 effective 2027-01-14"
     },
     {
       "id": "uk-online-safety",

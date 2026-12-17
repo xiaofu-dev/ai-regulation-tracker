@@ -11,6 +11,8 @@ const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'db.json'), 'utf
 
 const errors = [];
 const idSet = new Set();
+const ALLOWED_DATE_KIND = new Set(['Signed', 'Adopted (signed)', 'Published', 'Entry into force',
+  'Application', 'Rules adopted', 'Rules effective']);
 const ALLOWED_STATUS = new Set(['In force', 'In force (phased)', 'Passed', 'Proposed', 'Draft', 'Under negotiation',
   'Amended', 'Repealed', 'Lapsed', 'Voluntary', 'Strategy', 'Guidance']);
 
@@ -35,6 +37,12 @@ DATA.regulations.forEach(r => {
   if (r.statusSource) checkUrl(r.statusSource, id + ' statusSource');
   (r.sources || []).forEach((s, i) => checkUrl(s, `${id} source[${i}]`));
   if (r.status && !ALLOWED_STATUS.has(r.status)) errors.push(`${id}: unrecognized status "${r.status}"`);
+  if (r.aliases !== undefined && (!Array.isArray(r.aliases) || r.aliases.some(a => typeof a !== 'string' || !a)))
+    errors.push(`${id}: aliases must be an array of non-empty strings`);
+  (r.keyDates || []).forEach((k, i) => {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(k.date || '')) errors.push(`${id}: keyDates[${i}] bad date "${k.date}"`);
+    if (k.kind !== undefined && !ALLOWED_DATE_KIND.has(k.kind)) errors.push(`${id}: keyDates[${i}] unrecognized kind "${k.kind}"`);
+  });
   if (!DATA.countries.find(c => c.id === r.country)) errors.push(`${id}: unknown country "${r.country}"`);
 });
 
@@ -58,6 +66,24 @@ sample.forEach(s => {
   if (!r.officialUrl) errors.push(`factCheckSample: ${s.id} no official url`);
   if (!r.lastVerified) errors.push(`factCheckSample: ${s.id} no last_verified`);
 });
+
+// Timeline regressions fixed 2026-12-17 (EU 2026/1744 deferral; Colorado SB26-189).
+// Signing / entry-into-force / application / rule dates must stay distinct.
+function expectDate(id, date, kind) {
+  const r = DATA.regulations.find(x => x.id === id);
+  if (!r || !(r.keyDates || []).some(k => k.date === date && k.kind === kind))
+    errors.push(`${id}: missing keyDate ${date} (${kind})`);
+}
+expectDate('eu-ai-act', '2027-12-02', 'Application'); // Annex III, Art. 6(2)
+expectDate('eu-ai-act', '2028-08-02', 'Application'); // Annex I, Art. 6(1)
+expectDate('us-colorado-ai', '2026-05-14', 'Signed');
+expectDate('us-colorado-ai', '2027-01-01', 'Application');
+expectDate('us-colorado-ai', '2027-01-14', 'Rules effective');
+{
+  const co = DATA.regulations.find(x => x.id === 'us-colorado-ai');
+  const hay = [co && co.name, co && co.shortName, ...((co && co.aliases) || [])].join(' ').toLowerCase();
+  if (!hay.includes('sb26-189')) errors.push('us-colorado-ai: SB26-189 not searchable (name/shortName/aliases)');
+}
 
 console.log(`Data check: countries=${DATA.countries.length} laws=${DATA.regulations.length} comparisons=${DATA.comparisons.length} factSample=${sample.length}`);
 if (errors.length) {
