@@ -45,6 +45,10 @@ function slug(s) {
 }
 
 function layout(title, body, { desc = '', path = '' } = {}) {
+  // Single canonical host for every absolute URL (canonical, OG, JSON-LD,
+  // sitemap, robots, llms.txt): https://ai-regulation.x-f.ai — never the
+  // www variant. Internal links stay root-relative so they inherit it.
+  const canonical = String(SITE.baseUrl).replace(/\/+$/, '') + (path || '/');
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -52,7 +56,12 @@ function layout(title, body, { desc = '', path = '' } = {}) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} — ${esc(SITE.name)}</title>
 <meta name="description" content="${esc(desc || title)}">
-<link rel="canonical" href="${esc(SITE.baseUrl + path)}">
+<link rel="canonical" href="${esc(canonical)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${esc(SITE.name)}">
+<meta property="og:title" content="${esc(title)} — ${esc(SITE.name)}">
+<meta property="og:description" content="${esc(desc || title)}">
+<meta property="og:url" content="${esc(canonical)}">
 <script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":SITE.name,"url":SITE.baseUrl+"/","description":"A source-linked reference of AI laws and regulations worldwide. General information only, not legal advice.","dateModified":SITE.dataAsOf},{"@type":"Dataset","name":"AI Policy Atlas — global AI laws and regulations","description":"Structured reference of AI laws, regulations and policy instruments across countries and regions, each linked to its official source with a last-verified date. General information only, not legal advice.","url":SITE.baseUrl+"/","dateModified":SITE.dataAsOf,"creator":{"@type":"Organization","name":SITE.name},"isAccessibleForFree":true}]})}</script>
 <link rel="stylesheet" href="/styles.css">
 </head>
@@ -441,6 +450,9 @@ function main() {
 
   const sitemapUrls = pageSitemap();
   pageRobots();
+  // If the www variant is ever attached to this Pages project, fold it onto
+  // the canonical host instead of serving a duplicate copy.
+  write('_redirects', 'https://www.ai-regulation.x-f.ai/* https://ai-regulation.x-f.ai/:splat 301\n');
 
   const pages = countFiles(OUT);
   console.log(`Built ${pages} HTML pages into ${path.relative(ROOT, OUT)}/`);

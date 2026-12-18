@@ -53,6 +53,36 @@ for (const file of files) {
   }
 }
 
+// Host-consistency gate: every absolute self URL must use the canonical
+// host https://ai-regulation.x-f.ai. The www variant must never appear in
+// pages/sitemap/robots/llms.txt (only in _redirects, which folds it away).
+const CANONICAL_HOST = 'https://ai-regulation.x-f.ai';
+let hostErrors = [];
+for (const file of walk(OUT)) {
+  const rel = path.relative(OUT, file);
+  if (rel === '_redirects') continue;
+  if (!/\.(html|xml|txt)$/.test(rel)) continue;
+  const text = fs.readFileSync(file, 'utf8');
+  if (text.includes('www.ai-regulation.x-f.ai')) hostErrors.push(`${rel}: www host residue`);
+  if (rel.endsWith('.html')) {
+    const canon = text.match(/<link rel="canonical" href="([^"]+)"/);
+    if (!canon || !canon[1].startsWith(CANONICAL_HOST + '/')) hostErrors.push(`${rel}: canonical not on canonical host`);
+    const og = text.match(/<meta property="og:url" content="([^"]+)"/);
+    if (!og || og[1] !== (canon && canon[1])) hostErrors.push(`${rel}: og:url missing or != canonical`);
+  }
+  if (rel === 'sitemap.xml') {
+    for (const m of text.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+      if (!m[1].startsWith(CANONICAL_HOST + '/')) hostErrors.push(`sitemap.xml: non-canonical loc ${m[1]}`);
+    }
+  }
+}
+if (hostErrors.length) {
+  console.error(`FAIL: ${hostErrors.length} host-consistency error(s):`);
+  hostErrors.slice(0, 20).forEach(e => console.error('  ' + e));
+  process.exit(1);
+}
+console.log('PASS: canonical/OG/sitemap/robots/llms all on https://ai-regulation.x-f.ai, no www residue.');
+
 console.log(`Checked ${checked} links across ${files.length} pages.`);
 if (broken.length) {
   console.error(`FAIL: ${broken.length} internal dead link(s):`);
